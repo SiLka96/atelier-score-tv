@@ -1,0 +1,119 @@
+name: Release TV All Platforms
+
+on:
+  push:
+    branches: [main]
+    tags:
+      - "v*"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-package:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build packages and run tests
+        run: |
+          npm run build
+          npm test
+
+      - name: Setup Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Setup Android SDK (API 35)
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-35 build-tools;35.0.0"
+
+      - name: Setup Gradle 8.10.2
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+
+      - name: Decode upload keystore and build Android TV APK & AAB
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
+        run: |
+          if [ -n "${ANDROID_KEYSTORE_BASE64}" ]; then
+            KEYSTORE_FILE="${RUNNER_TEMP}/atelier-score-upload-key.p12"
+            echo "${ANDROID_KEYSTORE_BASE64}" | base64 --decode > "${KEYSTORE_FILE}"
+            export KEYSTORE_PATH="${KEYSTORE_FILE}"
+            export REQUIRE_RELEASE_SIGNING="true"
+            echo "Release keystore decoded to runner temp."
+          elif [[ "${GITHUB_REF}" == refs/tags/* ]]; then
+            echo "::error::ANDROID_KEYSTORE_BASE64 secret is required for tagged release builds."
+            exit 1
+          else
+            echo "No ANDROID_KEYSTORE_BASE64 secret provided; falling back to debug signing."
+          fi
+          gradle assembleRelease bundleRelease -p platforms/android-tv --no-daemon
+
+      - name: Collect APK/AAB into releases/ and update SHA256SUMS.txt
+        run: |
+          set -euo pipefail
+          mkdir -p releases
+          APK_PATH="$(find platforms/android-tv/app/build/outputs/apk/release -maxdepth 1 -name "*.apk" | sort | head -n 1 || true)"
+          AAB_PATH="$(find platforms/android-tv/app/build/outputs/bundle/release -maxdepth 1 -name "*.aab" | sort | head -n 1 || true)"
+          if [ -n "${APK_PATH}" ]; then
+            cp "${APK_PATH}" releases/AtelierScore-tv-release-1.0.0.apk
+          fi
+          if [ -n "${AAB_PATH}" ]; then
+            cp "${AAB_PATH}" releases/AtelierScore-tv-playstore-1.0.0.aab
+          fi
+          (
+            cd releases
+            rm -f SHA256SUMS.txt
+            sha256sum *.wgt *.ipk *.zip *.apk *.aab > SHA256SUMS.txt
+            cat SHA256SUMS.txt
+          )
+
+      - name: Upload atelier-score-tv-binaries artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: atelier-score-tv-binaries
+          path: |
+            releases/*
+            !releases/store-kit
+          retention-days: 30
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/web
+
+  deploy-pages:
+    name: Deploy Web/PWA to GitHub Pages
+    needs: build-and-package
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

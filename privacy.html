@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="alabaster">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — atelier · SCORE</title>
+  <meta name="description" content="100% Local-First политика конфиденциальности atelier · SCORE. Ноль облачного трекинга, ноль телеметрии, соответствие GDPR, CCPA, App Store и Google Play." />
+  <style>
+    :root,
+    [data-theme="alabaster"] {
+      --canvas: #EAE7E1;
+      --panel: #FAF8F5;
+      --glass: rgba(250, 248, 245, 0.84);
+      --ink: #262523;
+      --secondary: #6E6A63;
+      --hairline: rgba(38, 37, 35, 0.11);
+      --champagne: #A9814D;
+      --champagne-grad: linear-gradient(135deg, #D4B483 0%, #A9814D 100%);
+      --shadow: 0 18px 44px rgba(38, 37, 35, 0.08);
+    }
+
+    [data-theme="charcoal"] {
+      --canvas: #1C1B19;
+      --panel: #2C2A26;
+      --glass: rgba(44, 42, 38, 0.84);
+      --ink: #EFECE6;
+      --secondary: #9E988E;
+      --hairline: rgba(239, 236, 230, 0.11);
+      --shadow: 0 22px 54px rgba(0, 0, 0, 0.34);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Inter", system-ui, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+      transition: background 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: 15px;
+    }
+
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--champagne-grad); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+
+    .theme-btn {
+      appearance: none;
+      border: 1px solid var(--hairline);
+      background: var(--panel);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    main { padding: 48px 0 56px; }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 10px;
+    }
+
+    h1 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 10px; }
+    .meta { font-size: 13px; color: var(--secondary); margin-bottom: 28px; }
+
+    .doc-card {
+      background: var(--panel);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 { font-size: 19px; margin: 24px 0 8px; letter-spacing: -0.01em; }
+    h2:first-child { margin-top: 0; }
+    p, li { font-size: 14.5px; color: var(--secondary); margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    strong { color: var(--ink); }
+
+    .summary-box {
+      border-left: 3px solid var(--champagne);
+      background: rgba(212, 180, 131, 0.09);
+      padding: 14px 18px;
+      border-radius: 0 14px 14px 0;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    footer {
+      border-top: 1px solid var(--hairline);
+      padding: 28px 0 40px;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    .foot-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .foot-links a:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <span class="brand-dot"></span>
+        <span>atelier · SCORE</span>
+      </a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="./index.html">Табло</a>
+        <a href="./remote.html">Пульт</a>
+        <a href="./about.html">О продукте</a>
+        <a href="./install.html">Установка</a>
+        <a class="active" href="./privacy.html">Приватность</a>
+        <a href="./terms.html">Условия</a>
+      </nav>
+      <button class="theme-btn" id="themeToggle" type="button">Тёмный Charcoal</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="eyebrow">100% Local-First Privacy Policy</div>
+    <h1>Политика конфиденциальности</h1>
+    <p class="meta">Актуальная редакция: декабрь 2026 · Соответствует GDPR, CCPA, Apple App Store и Google Play</p>
+
+    <article class="doc-card">
+      <div class="summary-box">
+        <strong>Коротко:</strong> atelier · SCORE не собирает, не хранит и не передаёт на серверы разработчика никаких персональных данных, телеметрии, аналитики или истории матчей. Всё работает локально на вашем устройстве.
+      </div>
+
+      <h2>1. Архитектура без облака (Zero Cloud Tracking)</h2>
+      <p>
+        Приложение спроектировано по принципу <strong>100% Local-First</strong>. Мы не используем сторонние рекламные сети, аналитические SDK,
+        файлы cookie для отслеживания, пиксели, внешние CDN-шрифты или облачные базы данных.
+      </p>
+
+      <h2>2. Какие данные хранятся локально</h2>
+      <p>Для удобства использования в локальном хранилище устройства (<code>localStorage</code> / хранилище ТВ-приложения) могут сохраняться только технические настройки:</p>
+      <ul>
+        <li>Выбранная тема оформления (<strong>Light Alabaster</strong> или <strong>Warm Charcoal</strong>).</li>
+        <li>Пользовательские названия команд, цвета и активный пресет матча.</li>
+        <li>Настройки звука WebAudio и защиты от выгорания экрана OLED.</li>
+        <li>Опциональный <strong>4-значный локальный PIN-код</strong> для защиты пульта судьи.</li>
+      </ul>
+      <p>Вы можете удалить все эти данные в любой момент через сброс настроек приложения или очистку кэша браузера.</p>
+
+      <h2>3. Пульт судьи по локальному Wi-Fi</h2>
+      <p>
+        Когда вы запускаете пульт судьи (<strong>./remote.html</strong>) через локальный сервер (<code>node server.js</code>),
+        обмен командами (счёт, таймер, раунды, звуки) происходит исключительно внутри вашей локальной сети Wi-Fi.
+        Команды не покидают пределы маршрутизатора и не записываются на внешние серверы.
+      </p>
+
+      <h2>4. Покупки и подписки</h2>
+      <p>
+        При оформлении <strong>Club Pro</strong> или <strong>Venue Lifetime</strong> через Apple App Store или Google Play обработка платежа,
+        банковских карт и налогов осуществляется исключительно соответствующей платформой (Apple / Google).
+        atelier · SCORE не получает доступ к вашим платёжным реквизитам.
+      </p>
+
+      <h2>5. Права пользователей (GDPR / CCPA)</h2>
+      <p>
+        Поскольку мы не собираем и не храним персональные данные на своих серверах, мы не продаём и не передаём информацию третьим лицам.
+        По вопросам конфиденциальности вы можете обратиться к правообладателю через канал поддержки на странице магазина приложений.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <span>© atelier · SCORE — Local-First Smart TV Scoreboard</span>
+      <div class="foot-links">
+        <a href="./index.html">Табло</a>
+        <a href="./remote.html">Пульт</a>
+        <a href="./about.html">О продукте</a>
+        <a href="./install.html">Установка</a>
+        <a href="./terms.html">Условия</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var saved = null;
+      try { saved = localStorage.getItem("atelier_theme"); } catch (e) {}
+      function apply(theme) {
+        var next = theme === "charcoal" ? "charcoal" : "alabaster";
+        root.setAttribute("data-theme", next);
+        btn.textContent = next === "charcoal" ? "Светлый Alabaster" : "Тёмный Charcoal";
+        try { localStorage.setItem("atelier_theme", next); } catch (e) {}
+      }
+      apply(saved || "alabaster");
+      btn.addEventListener("click", function () {
+        apply(root.getAttribute("data-theme") === "charcoal" ? "alabaster" : "charcoal");
+      });
+    })();
+  </script>
+</body>
+</html>

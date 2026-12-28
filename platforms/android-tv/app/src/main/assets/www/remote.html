@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="alabaster">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#EAE7E1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>atelier · SCORE — Пульт судьи</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./css/remote.css">
+</head>
+<body>
+  <div class="remote-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="brand-group">
+        <a href="./index.html" class="icon-btn" id="btn-back" title="TV">←</a>
+        <div class="brand-mark">atelier <span>· SCORE</span></div>
+        <div class="conn-badge" id="conn-badge">
+          <span class="dot"></span>
+          <span id="conn-label">LAN…</span>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn referee-only" id="btn-undo" type="button" aria-label="Undo">↶</button>
+        <button class="icon-btn" id="btn-lang" type="button" aria-label="Language">RU</button>
+        <button class="icon-btn" id="btn-theme" type="button" aria-label="Theme">◐</button>
+      </div>
+    </header>
+
+    <!-- Mode Switch Strip -->
+    <nav class="mode-strip referee-only" id="mode-strip" aria-label="Modes"></nav>
+
+    <!-- Mode-Adaptive Referee Pad -->
+    <main class="card" id="pad-container"></main>
+
+    <!-- Quick Acoustic Bar -->
+    <section class="card referee-only" aria-label="Signals">
+      <div class="card-header">
+        <div class="card-title" id="acoustic-title">АКУСТИЧЕСКИЕ СИГНАЛЫ</div>
+      </div>
+      <div class="acoustic-bar" id="acoustic-bar">
+        <button class="sound-btn" type="button" data-sound="gong">
+          <span class="ico">◎</span>
+          <span data-label-ru="Гонг" data-label-en="Gong">Гонг</span>
+        </button>
+        <button class="sound-btn" type="button" data-sound="siren">
+          <span class="ico">△</span>
+          <span data-label-ru="Сирена" data-label-en="Siren">Сирена</span>
+        </button>
+        <button class="sound-btn" type="button" data-sound="whistle">
+          <span class="ico">≈</span>
+          <span data-label-ru="Свисток" data-label-en="Whistle">Свисток</span>
+        </button>
+        <button class="sound-btn" type="button" data-sound="bell">
+          <span class="ico">◇</span>
+          <span data-label-ru="Звонок" data-label-en="Bell">Звонок</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Team Customization Panel -->
+    <section class="card referee-only" id="team-custom-card">
+      <div class="card-header">
+        <div class="card-title" id="custom-title">КОМАНДЫ И ОФОРМЛЕНИЕ</div>
+        <button class="btn btn-sm btn-soft" type="button" id="btn-swap-sides">⇄ Стороны</button>
+      </div>
+      <div class="custom-section" id="team-custom-body"></div>
+    </section>
+
+    <!-- Intermission Sponsor Banner Panel -->
+    <section class="card referee-only" id="sponsor-banner-card">
+      <div class="card-header">
+        <div class="card-title" id="sponsor-card-title">БАННЕР ПЕРЕРЫВА (СПОНСОР)</div>
+        <button class="btn btn-sm btn-soft" type="button" id="btn-toggle-sponsor">Выкл</button>
+      </div>
+      <div class="custom-section" style="display:flex;flex-direction:column;gap:8px;">
+        <input type="text" class="text-input" id="sponsor-badge-input" maxlength="24" placeholder="ПАРТНЁР" />
+        <input type="text" class="text-input" id="sponsor-title-input" maxlength="64" placeholder="Название спонсора / объявление" />
+        <input type="text" class="text-input" id="sponsor-subtitle-input" maxlength="120" placeholder="Подзаголовок или акция" />
+        <button class="btn btn-sm btn-champagne" type="button" id="btn-save-sponsor">Сохранить баннер</button>
+      </div>
+    </section>
+
+    <!-- Custom Rule Builder -->
+    <details class="card custom-preset-builder referee-only" id="custom-preset-builder">
+      <summary class="card-title" id="cpb-summary" style="cursor:pointer;list-style:none;">+ СВОИ РЕГЛАМЕНТЫ (КОНСТРУКТОР)</summary>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:12px;">
+        <select class="text-input" id="cpb-mode">
+          <option value="team_match">Командный матч</option>
+          <option value="basketball">Баскетбол</option>
+          <option value="padel_tennis">Падел / Теннис</option>
+        </select>
+        <input type="text" class="text-input" id="cpb-title" maxlength="48" placeholder="Название регламента" />
+        <div class="btn-row">
+          <input type="number" class="text-input" id="cpb-minutes" min="1" max="120" value="15" placeholder="Мин." aria-label="Minutes" />
+          <input type="number" class="text-input" id="cpb-periods" min="1" max="12" value="2" placeholder="Периоды / сеты" aria-label="Periods or sets" />
+        </div>
+        <div class="btn-row">
+          <input type="number" class="text-input" id="cpb-foul-limit" min="0" max="20" value="5" placeholder="Лимит фолов" aria-label="Foul limit" />
+          <label style="display:flex;align-items:center;gap:6px;font-size:13px;padding:0 6px;">
+            <input type="checkbox" id="cpb-golden-point" checked />
+            <span id="cpb-golden-label">Golden Point</span>
+          </label>
+        </div>
+        <button class="btn btn-sm btn-champagne" type="button" id="btn-save-custom-preset">Сохранить регламент</button>
+        <div id="custom-presets-list" style="display:flex;flex-direction:column;gap:6px;"></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Optional 4-Digit Match PIN Overlay -->
+  <div class="pin-overlay is-hidden" id="pin-overlay" role="dialog" aria-modal="true" aria-labelledby="pin-title">
+    <div class="pin-card">
+      <h2 class="pin-title" id="pin-title">PIN-код матча</h2>
+      <p class="pin-sub" id="pin-sub">Введите 4-значный код для управления табло</p>
+      <div class="pin-dots" id="pin-dots">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+      <div class="pin-error" id="pin-error"></div>
+      <div class="pin-keypad" id="pin-keypad">
+        <button class="pin-key" type="button" data-digit="1">1</button>
+        <button class="pin-key" type="button" data-digit="2">2</button>
+        <button class="pin-key" type="button" data-digit="3">3</button>
+        <button class="pin-key" type="button" data-digit="4">4</button>
+        <button class="pin-key" type="button" data-digit="5">5</button>
+        <button class="pin-key" type="button" data-digit="6">6</button>
+        <button class="pin-key" type="button" data-digit="7">7</button>
+        <button class="pin-key" type="button" data-digit="8">8</button>
+        <button class="pin-key" type="button" data-digit="9">9</button>
+        <button class="pin-key" type="button" data-pin-act="clear">C</button>
+        <button class="pin-key" type="button" data-digit="0">0</button>
+        <button class="pin-key" type="button" data-pin-act="back">⌫</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/presets.js"></script>
+  <script src="./js/rules-engine.js"></script>
+  <script src="./js/remote-app.js"></script>
+</body>
+</html>

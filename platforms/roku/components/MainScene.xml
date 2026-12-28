@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+
+    <children>
+        <!-- Background: Warm Charcoal #1C1B19 -->
+        <Rectangle id="bg" width="1920" height="1080" color="0x1C1B19FF" />
+
+        <!-- Subtle Architectural Top Hairline -->
+        <Rectangle id="topHairline" translation="[96, 86]" width="1728" height="2" color="0xD4B48366" />
+        <Rectangle id="accentLeft" translation="[96, 84]" width="120" height="6" color="0x5B7C99FF" />
+        <Rectangle id="accentRight" translation="[1704, 84]" width="120" height="6" color="0xC86D51FF" />
+
+        <!-- Header Lockup -->
+        <Label id="brandLabel"
+               translation="[96, 108]"
+               width="900"
+               height="56"
+               text="atelier  ·  SCORE"
+               color="0xFAF8F5FF"
+               font="font:LargeBoldSystemFont" />
+        <Label id="hintLabel"
+               translation="[1024, 118]"
+               width="800"
+               height="40"
+               horizAlign="right"
+               text="LEFT/RIGHT: Mode   UP/DOWN: Score   OK: Switch / Reset"
+               color="0xD4B483CC"
+               font="font:SmallSystemFont" />
+
+        <!-- 1x4 Focusable Mode Selector Row -->
+        <Group id="modeRow" translation="[96, 200]">
+            <Rectangle id="card0" translation="[0, 0]" width="414" height="110" color="0x2A2825FF" />
+            <Rectangle id="cardBorder0" translation="[0, 104]" width="414" height="6" color="0xD4B483FF" />
+            <Label id="cardText0" translation="[0, 0]" width="414" height="110" horizAlign="center" vertAlign="center" text="PADEL" color="0xFAF8F5FF" font="font:MediumBoldSystemFont" />
+
+            <Rectangle id="card1" translation="[438, 0]" width="414" height="110" color="0x242320FF" />
+            <Rectangle id="cardBorder1" translation="[438, 104]" width="414" height="6" color="0x3A3732FF" />
+            <Label id="cardText1" translation="[438, 0]" width="414" height="110" horizAlign="center" vertAlign="center" text="TEAM" color="0xEAE7E1B0" font="font:MediumBoldSystemFont" />
+
+            <Rectangle id="card2" translation="[876, 0]" width="414" height="110" color="0x242320FF" />
+            <Rectangle id="cardBorder2" translation="[876, 104]" width="414" height="6" color="0x3A3732FF" />
+            <Label id="cardText2" translation="[876, 0]" width="414" height="110" horizAlign="center" vertAlign="center" text="HIIT" color="0xEAE7E1B0" font="font:MediumBoldSystemFont" />
+
+            <Rectangle id="card3" translation="[1314, 0]" width="414" height="110" color="0x242320FF" />
+            <Rectangle id="cardBorder3" translation="[1314, 104]" width="414" height="6" color="0x3A3732FF" />
+            <Label id="cardText3" translation="[1314, 0]" width="414" height="110" horizAlign="center" vertAlign="center" text="POKER" color="0xEAE7E1B0" font="font:MediumBoldSystemFont" />
+        </Group>
+
+        <!-- Dual Scoreboard Tablet -->
+        <Group id="board" translation="[96, 360]">
+            <Rectangle id="panelLeft" translation="[0, 0]" width="840" height="540" color="0x262523FF" />
+            <Rectangle id="panelLeftBar" translation="[64, 48]" width="140" height="8" color="0x5B7C99FF" />
+            <Label id="leftTitle" translation="[64, 80]" width="712" height="50" text="NORTH" color="0xD4B483FF" font="font:MediumBoldSystemFont" />
+            <Label id="leftScore" translation="[64, 150]" width="712" height="320" horizAlign="center" vertAlign="center" text="0" color="0xFAF8F5FF" font="font:LargeBoldSystemFont" />
+
+            <Rectangle id="panelRight" translation="[888, 0]" width="840" height="540" color="0x262523FF" />
+            <Rectangle id="panelRightBar" translation="[952, 48]" width="140" height="8" color="0xC86D51FF" />
+            <Label id="rightTitle" translation="[952, 80]" width="712" height="50" text="SOUTH" color="0xD4B483FF" font="font:MediumBoldSystemFont" />
+            <Label id="rightScore" translation="[952, 150]" width="712" height="320" horizAlign="center" vertAlign="center" text="0" color="0xFAF8F5FF" font="font:LargeBoldSystemFont" />
+        </Group>
+
+        <!-- Status Footer -->
+        <Label id="statusLabel"
+               translation="[96, 948]"
+               width="1728"
+               height="48"
+               horizAlign="center"
+               text="PADEL  ·  Active Side: NORTH  ·  Press OK to toggle side, Replay to reset"
+               color="0x9E978DFF"
+               font="font:SmallSystemFont" />
+    </children>
+</component>

@@ -1,0 +1,268 @@
+{
+  "product": {
+    "name": "Atelier Score",
+    "wordmark": "atelier · SCORE",
+    "category": "Sports / Utilities",
+    "positioning": "Quiet-luxury multi-sport TV scoreboard inspired by Apple tvOS and Dieter Rams industrial design, engineered for 15-meter legibility, zero-latency offline audio, and $0 local Wi-Fi QR remote control.",
+    "supportedSports": [
+      "Padel & Tennis (Golden Point & Advantage)",
+      "Basketball (24s / 14s Shot Clock)",
+      "Poker Director PRO (Blinds, Antes & Breaks)",
+      "Boxing & HIIT (Rounds, Rest & Warning Bell)",
+      "Billiards & Cue Sports",
+      "Multi-Sport Custom Matches"
+    ],
+    "platforms": [
+      "apple_tvos",
+      "google_play_tv",
+      "amazon_fire_tv",
+      "samsung_tizen",
+      "lg_webos",
+      "roku"
+    ]
+  },
+  "pricing": {
+    "currency": "USD",
+    "tiers": {
+      "atelier_club_pro_monthly": {
+        "price": 2.99,
+        "displayPrice": "$2.99/mo",
+        "type": "auto_renewable_subscription",
+        "billingPeriod": "P1M",
+        "label": "Personal Pro Monthly"
+      },
+      "atelier_club_pro_yearly": {
+        "price": 19.99,
+        "displayPrice": "$19.99/yr",
+        "type": "auto_renewable_subscription",
+        "billingPeriod": "P1Y",
+        "label": "Personal Pro Yearly",
+        "savingsNote": "Save 44% vs monthly"
+      },
+      "atelier_club_pro_lifetime": {
+        "price": 29.99,
+        "displayPrice": "$29.99",
+        "type": "non_consumable",
+        "label": "Personal Pro Lifetime"
+      },
+      "atelier_commercial_venue": {
+        "price": 49.99,
+        "displayPrice": "$49.99/screen",
+        "type": "non_consumable",
+        "label": "Commercial Venue"
+      },
+      "atelier_venue_pack": {
+        "price": 79.99,
+        "displayPrice": "$79.99 (up to 3 TVs) / $99/yr (up to 5 TVs)",
+        "type": "bundle",
+        "label": "Atelier Venue Pack (Signage + Score)"
+      }
+    }
+  },
+  "locales": {
+    "ru": {
+      "title": "Atelier Score — ТВ Табло",
+      "subtitle": "Тихая роскошь для арены",
+      "promotionalText": "Превратите любой Smart TV в эталонное табло с читаемостью с 15 метров. QR-пульт по Wi-Fi за 0 ₽, офлайн-гонг WebAudio и режимы для падела, баскетбола, покера и бокса.",
+      "shortDescription": "Дизайнерское ТВ-табло: падел, баскетбол 24/14с, покер, бокс и QR-пульт по Wi-Fi.",
+      "fullDescription": "Atelier Score (atelier · SCORE) — спортивное табло уровня тихой роскоши для вашего Smart TV. Вдохновлённое эстетикой Apple tvOS и промышленным минимализмом Дитера Рамса, приложение превращает любой экран в архитектурный инструмент с безупречной читаемостью с 15 метров.\n\nНикакого визуального шума, рекламы и громоздкого оборудования — только чистая типографика, выверенные пропорции и мгновенная реакция.\n\nПРОФЕССИОНАЛЬНЫЕ РЕЖИМЫ:\n• Падел и теннис — счёт по геймам и сетам, индикатор подачи, тай-брейки, классическое преимущество и режим Golden Point.\n• Баскетбол — четверти, основной таймер и точный shot clock 24/14 секунд, командные фолы и таймауты.\n• Poker Director PRO — структура блайндов, анте, таймер перерывов, уровни и чистый обзор стола для турнирных залов.\n• Бокс и HIIT — раунды, отдых, предупредительный сигнал и чёткая цветовая индикация фазы.\n• Бильярд и универсальные матчи — спокойный счёт для лаунжей, клубов и частных игр.\n\nАКУСТИКА И УПРАВЛЕНИЕ БЕЗ ИНТЕРНЕТА:\n• Встроенный синтезатор WebAudio — гонг, сирена и сигналы работают на 100% офлайн с нулевой задержкой и без загрузки аудиофайлов.\n• Базовый Wi-Fi QR-пульт бесплатно (0 $) — отсканируйте код на экране телевизора любым смартфоном в локальной сети Wi-Fi для +1/-1 счёта и старта/паузы таймера.\n\nPERSONAL PRO, CLUB PRO И VENUE PACK:\nБазовый QR-пульт (+1/-1 и старт/пауза) бесплатен навсегда. В Club Pro открываются защита Match PIN, хоккей и 2-минутные удаления, кастомные регламенты, экспорт протокола в CSV, турнирные сетки, блайнды покера и брендинг клуба.\n• Personal Pro: $2.99/мес, $19.99/год (-44%) или $29.99 Lifetime.\n• Commercial Venue: $49.99/экран.\n• Бандл Atelier Venue Pack (Signage + Score): $79.99 до 3 ТВ / $99/год до 5 ТВ.",
+      "keywords": "табло,падел,теннис,баскетбол,24с,бокс,хиит,покер,бильярд,таймер,счёт,qr пульт,гонг,клуб",
+      "iap": {
+        "atelier_club_pro_monthly": {
+          "title": "Personal Pro — Месяц",
+          "description": "Полный доступ ко всем режимам, Match PIN, хоккею/2-мин штрафам, кастомным регламентам, CSV-экспорту, сеткам и блайндам на 1 месяц."
+        },
+        "atelier_club_pro_yearly": {
+          "title": "Personal Pro — Год",
+          "description": "Годовой доступ к функциям Atelier Score Pro с выгодой 44%. Для тренеров, домашних арен и регулярных турниров."
+        },
+        "atelier_club_pro_lifetime": {
+          "title": "Personal Pro — Навсегда",
+          "description": "Разовая покупка без подписок. Постоянный доступ Personal Pro для домашнего ТВ со всеми режимами и обновлениями."
+        },
+        "atelier_commercial_venue": {
+          "title": "Commercial Venue (1 экран)",
+          "description": "Коммерческая лицензия Club Pro на 1 экран с правами публичного показа, Match PIN, брендингом клуба и CSV-протоколами."
+        }
+      },
+      "platforms": {
+        "apple_tvos": "Оптимизировано под фокус Siri Remote, OLED-тёмные сцены и 4K-рендеринг типографики tvOS. Используйте ключевые слова без повторов с названием и подзаголовком.",
+        "google_play_tv": "Адаптивный D-pad UX для Android TV и Google TV, чёткое краткое описание до 80 символов и локальный QR-пульт для смартфонов тренеров и судей.",
+        "amazon_fire_tv": "Упор на быстрый запуск с пульта Fire TV, работу без облачной авторизации и 100% офлайн-сигналы WebAudio для кортов и залов.",
+        "samsung_tizen": "Проверка контраста для ярких падел-кортов и лобби на панелях Samsung Smart TV; плавная навигация стрелками и мгновенное открытие QR-панели.",
+        "lg_webos": "Поддержка Magic Remote и классического пульта webOS, чёткие крупные цифры с 15 метров для баров, бильярдных и фитнес-студий.",
+        "roku": "Минималистичная презентация в Roku Channel Store с акцентом на простое управление со смартфона по QR-коду и отсутствие рекламы."
+      }
+    },
+    "en": {
+      "title": "Atelier Score — TV Scoreboard",
+      "subtitle": "Quiet luxury for every court",
+      "promotionalText": "Turn any Smart TV into a gallery-grade scoreboard readable from 15m. Free Wi-Fi QR phone remote, offline WebAudio gong, and pro modes for padel, hoops, poker & boxing.",
+      "shortDescription": "Refined TV scoreboard: padel, 24/14s hoops, poker, boxing & Wi-Fi QR remote.",
+      "fullDescription": "Atelier Score (atelier · SCORE) brings quiet-luxury clarity to every court, studio, and lounge. Inspired by Apple tvOS craftsmanship and Dieter Rams industrial design, it replaces cluttered arcade scoreboards with disciplined typography, calm surfaces, and effortless 15-meter legibility.\n\nNo ads, no accounts, no extra hardware—just precision timekeeping and instant presence on the screen you already own.\n\nDESIGNED FOR EVERY ARENA:\n• Padel & Tennis — Crisp set and game scoring, serve indicators, tie-breaks, Advantage, and Golden Point rules.\n• Basketball — Full game clock, quarters, team fouls, timeouts, and responsive 24/14-second shot clock.\n• Poker Director PRO — Blind levels, antes, break countdowns, and a calm tournament board built for serious rooms.\n• Boxing & HIIT — High-contrast round/rest intervals, warning bells, and instant phase recognition.\n• Billiards & Cue Sports — Minimalist scoring crafted for lounges, clubs, and private game rooms.\n\nZERO-LATENCY, 100% OFFLINE:\n• Built-in WebAudio Gong & Siren — Synthesized acoustic cues fire instantaneously offline with zero audio asset downloads.\n• Free Basic Wi-Fi QR Remote — Scan the on-screen QR code from any phone on the same Wi-Fi network for +1/-1 score updates and timer start/pause.\n\nPERSONAL PRO, CLUB PRO & VENUE PACK:\nBasic Wi-Fi QR remote (+1/-1 and timer start/pause) is Free forever. Club Pro unlocks Match PIN security, hockey & 2-minute penalties, custom match regulations, CSV protocol export, tournament brackets, full poker blinds, and club branding.\n• Personal Pro: $2.99/mo, $19.99/yr (save 44%), or $29.99 Lifetime.\n• Commercial Venue: $49.99/screen.\n• Atelier Venue Pack (Signage + Score): $79.99 up to 3 TVs / $99/yr up to 5 TVs.",
+      "keywords": "scoreboard,padel,tennis,basketball,shotclock,poker,boxing,hiit,timer,billiards,qr,remote,club,gong",
+      "iap": {
+        "atelier_club_pro_monthly": {
+          "title": "Personal Pro Monthly",
+          "description": "Unlock Match PIN, hockey 2-min penalties, custom regulations, CSV export, tournament brackets, poker blinds, and branding for one month."
+        },
+        "atelier_club_pro_yearly": {
+          "title": "Personal Pro Yearly",
+          "description": "Full annual access to Atelier Score Pro—save 44% vs monthly billing for coaches, leagues, and home arenas."
+        },
+        "atelier_club_pro_lifetime": {
+          "title": "Personal Pro Lifetime",
+          "description": "One-time purchase, zero recurring fees. Permanent Personal Pro access for your home TV with future mode updates."
+        },
+        "atelier_commercial_venue": {
+          "title": "Commercial Venue (1 screen)",
+          "description": "Permanent Club Pro license for one commercial screen with public-display rights, Match PIN, branding, and CSV exports."
+        }
+      },
+      "platforms": {
+        "apple_tvos": "Built for effortless Siri Remote focus navigation, crisp 4K tvOS typography, and serene dark OLED contrast. Keep App Store keyword field strictly <=100 chars with no duplicates.",
+        "google_play_tv": "Full D-pad navigation for Android TV & Google TV with clean 16:9 leanback framing and fast QR phone pairing on local Wi-Fi.",
+        "amazon_fire_tv": "Lead with zero-account simplicity, Fire TV remote responsiveness, and 100% offline WebAudio siren/gong reliability in gym and court environments.",
+        "samsung_tizen": "Optimized legibility for bright glass padel courts and hospitality lounges on Samsung displays with crisp vector-like typographic scaling.",
+        "lg_webos": "Smooth Magic Remote and D-pad control on LG webOS; emphasize quiet-luxury aesthetic suited to modern studios and lounges.",
+        "roku": "Position around instant setup, phone-as-remote via QR code, and ad-free professional look on any Roku-powered display."
+      }
+    },
+    "es": {
+      "title": "Atelier Score — Marcador TV",
+      "subtitle": "Lujo discreto para cada pista",
+      "promotionalText": "Convierte tu Smart TV en un marcador elegante legible a 15 metros. Mando QR por Wi-Fi gratis, gong WebAudio sin conexión y modos de pádel, baloncesto, póker y boxeo.",
+      "shortDescription": "Marcador TV de diseño: pádel, baloncesto 24/14s, póker, boxeo y mando QR.",
+      "fullDescription": "Atelier Score (atelier · SCORE) transforma cualquier televisor en un marcador de lujo silencioso. Inspirado en el refinamiento de Apple tvOS y el diseño industrial de Dieter Rams, sustituye los marcadores ruidosos por tipografía pura, superficies serenas y legibilidad impecable a 15 metros.\n\nSin anuncios, sin cuentas y sin hardware adicional: precisión absoluta desde el primer segundo.\n\nMODOS PROFESIONALES:\n• Pádel y Tenis — Juegos, sets, saque, tie-breaks, ventaja clásica y Punto de Oro (Golden Point).\n• Baloncesto — Reloj de partido, cuartos, faltas, tiempos muertos y reloj de posesión 24/14 segundos.\n• Poker Director PRO — Niveles de ciegas, antes, descansos y estructura clara para salas de torneo.\n• Boxeo y HIIT — Asaltos, descansos, aviso previo y lectura cromática instantánea.\n• Billar y Deportes de Sala — Diseño calmado para clubes, lounges y partidas privadas.\n\nAUDIO OFFLINE Y MANDO GRATUITO:\n• Gong y sirena WebAudio — Síntesis acústica 100% offline con latencia cero, sin descargas.\n• Mando QR Wi-Fi básico gratis — Controla +1/-1 y el inicio/pausa del cronómetro desde cualquier móvil en la misma red local.\n\nPERSONAL PRO, CLUB PRO Y VENUE PACK:\nEl mando QR básico es gratis. Club Pro añade Match PIN, hockey/sanciones de 2 min, reglamentos personalizados, exportación CSV, cuadros de torneo, ciegas de póker y marca del club.\n• Personal Pro: $2.99/mes, $19.99/año (ahorra 44%) o $29.99 Lifetime.\n• Commercial Venue: $49.99/pantalla.\n• Atelier Venue Pack (Signage + Score): $79.99 hasta 3 TV / $99/año hasta 5 TV.",
+      "keywords": "marcador,padel,tenis,baloncesto,24s,poker,boxeo,hiit,billar,reloj,qr,mando,gong,club,torneo",
+      "iap": {
+        "atelier_club_pro_monthly": {
+          "title": "Personal Pro Mensual",
+          "description": "Desbloquea Match PIN, hockey/2 min, reglamentos propios, CSV, cuadros de torneo, ciegas y marca durante un mes."
+        },
+        "atelier_club_pro_yearly": {
+          "title": "Personal Pro Anual",
+          "description": "Acceso anual completo a Atelier Score Pro con un 44% de ahorro. Ideal para entrenadores y arenas personales."
+        },
+        "atelier_club_pro_lifetime": {
+          "title": "Personal Pro Lifetime",
+          "description": "Pago único sin suscripciones. Licencia Personal Pro permanente para tu TV doméstico."
+        },
+        "atelier_commercial_venue": {
+          "title": "Commercial Venue (1 pantalla)",
+          "description": "Licencia comercial Club Pro permanente para una pantalla con derechos públicos, Match PIN, marca y CSV."
+        }
+      },
+      "platforms": {
+        "apple_tvos": "Prioriza el pádel (Golden Point) para España y Latinoamérica, con navegación fluida Siri Remote y contraste 4K en tvOS.",
+        "google_play_tv": "UX adaptada a D-pad para Android TV y Google TV, ideal para clubes deportivos con televisores conectados y mando QR.",
+        "amazon_fire_tv": "Destaca la instalación inmediata, ausencia de anuncios y señales WebAudio sin conexión para gimnasios y pistas.",
+        "samsung_tizen": "Alta visibilidad en pistas de cristal iluminadas y lounges modernos en televisores Samsung Smart TV.",
+        "lg_webos": "Compatible con Magic Remote y cruceta tradicional; estética premium pensada para clubes de pádel y salas de billar.",
+        "roku": "Foco en simplicidad plug-and-play para Latinoamérica: escanea el QR en tu móvil y controla el marcador al instante."
+      }
+    },
+    "de": {
+      "title": "Atelier Score — Anzeigetafel",
+      "subtitle": "Ruhige Eleganz für jedes Spiel",
+      "promotionalText": "Ihr Smart TV wird zur edlen Anzeigetafel mit 15 m Lesbarkeit. Gratis Wi-Fi-QR-Steuerung, Offline-WebAudio-Gong & Modi für Padel, Basketball, Poker und Boxen.",
+      "shortDescription": "Edle TV-Anzeigetafel: Padel, Basketball 24/14s, Poker, Boxen & QR-Steuerung.",
+      "fullDescription": "Atelier Score (atelier · SCORE) bringt ruhige Luxus-Ästhetik auf jeden Bildschirm. Inspiriert von Apple tvOS und dem Industriedesign von Dieter Rams ersetzt die App überladene Sportgrafiken durch klare Typografie, ausgewogene Proportionen und perfekte Lesbarkeit aus 15 Metern Entfernung.\n\nKeine Werbung, kein Konto, keine Zusatzhardware – nur präzise Zeit- und Punktezählung auf Ihrem bestehenden Smart TV.\n\nPROFESSIONELLE SPORTMODI:\n• Padel & Tennis — Sätze, Spiele, Aufschlaganzeige, Tie-Breaks, Vorteil und Golden Point.\n• Basketball — Viertel, Spieluhr, Teamfouls, Auszeiten und präzise 24/14-Sekunden-Shot-Clock.\n• Poker Director PRO — Blind-Strukturen, Antes, Pausen-Timer und ruhige Turnierübersicht.\n• Boxen & HIIT — Runden, Pausen, Warnton und sofort erkennbare Phasenwechsel.\n• Billard & Club-Spiele — Zurückhaltendes Design für Lounges, Vereine und private Räume.\n\n100 % OFFLINE & KOSTENLOSE FERNBEDIENUNG:\n• WebAudio-Gong & Sirene — Sofortige Klangsynthese komplett offline ohne Latenz oder Downloads.\n• Gratis Wi-Fi-QR-Basissteuerung — +1/-1 Punkte und Timer Start/Pause direkt vom Smartphone im lokalen WLAN.\n\nPERSONAL PRO, CLUB PRO & VENUE PACK:\nDie Basis-QR-Steuerung ist dauerhaft kostenlos. Club Pro enthält Match PIN, Hockey/2-Min-Strafen, eigene Spielregeln, CSV-Export, Turnierbäume, Poker-Blinds und Club-Branding.\n• Personal Pro: $2.99/Monat, $19.99/Jahr (44 % Ersparnis) oder $29.99 Lifetime.\n• Commercial Venue: $49.99/Display.\n• Atelier Venue Pack (Signage + Score): $79.99 bis 3 TVs / $99/Jahr bis 5 TVs.",
+      "keywords": "anzeigetafel,padel,tennis,basketball,24s,poker,boxen,hiit,billard,timer,qr,gong,club,uhr",
+      "iap": {
+        "atelier_club_pro_monthly": {
+          "title": "Personal Pro Monat",
+          "description": "Match PIN, Hockey/2-Min-Strafen, eigene Regeln, CSV-Export, Turnierbäume, Poker-Blinds und Branding für einen Monat."
+        },
+        "atelier_club_pro_yearly": {
+          "title": "Personal Pro Jahr",
+          "description": "Jährlicher Zugang zu Atelier Score Pro mit 44 % Ersparnis – ideal für Trainer und private Arenen."
+        },
+        "atelier_club_pro_lifetime": {
+          "title": "Personal Pro Lifetime",
+          "description": "Einmalzahlung ohne Abo. Dauerhafte Personal-Pro-Lizenz für Ihren privaten Smart TV."
+        },
+        "atelier_commercial_venue": {
+          "title": "Commercial Venue (1 Display)",
+          "description": "Dauerhafte Club-Pro-Lizenz für ein kommerzielles Display inkl. Match PIN, Branding und CSV-Export."
+        }
+      },
+      "platforms": {
+        "apple_tvos": "Starke Betonung der Dieter-Rams-Designsprache und klaren 4K-Lesbarkeit auf Apple TV mit flüssiger Siri-Remote-Bedienung.",
+        "google_play_tv": "Saubere D-Pad-Steuerung für Android TV & Google TV, inklusive schnellem QR-Pairing über das lokale WLAN.",
+        "amazon_fire_tv": "Fokus auf Datenschutz ohne Cloud-Zwang, sofortige Einsatzbereitschaft und zuverlässigen Offline-Gong.",
+        "samsung_tizen": "Optimale Kontraste für helle Sportstudios und Club-Lounges auf Samsung Smart TVs.",
+        "lg_webos": "Unterstützt Magic Remote und klassische Navigation für Fitness-Boutiquen und Billard-Lounges.",
+        "roku": "Prägnante Produktbeschreibung mit Fokus auf werbefreie Eleganz und Smartphone-Steuerung per QR."
+      }
+    },
+    "fr": {
+      "title": "Atelier Score — Tableau TV",
+      "subtitle": "Le luxe discret du score",
+      "promotionalText": "Transformez votre Smart TV en tableau de score lisible à 15 mètres. Télécommande QR Wi-Fi gratuite, gong WebAudio hors ligne et modes padel, basket, poker et boxe.",
+      "shortDescription": "Tableau TV épuré : padel, basket 24/14s, poker, boxe et télécommande QR Wi-Fi.",
+      "fullDescription": "Atelier Score (atelier · SCORE) élève le tableau de score au rang d'objet d'architecture. Inspiré par Apple tvOS et le design industriel de Dieter Rams, il remplace les interfaces surchargées par une typographie rigoureuse, des contrastes maîtrisés et une lisibilité parfaite à 15 mètres.\n\nSans publicité, sans compte, sans matériel additionnel : l'essentiel, exécuté avec une précision absolue.\n\nMODES DÉDIÉS :\n• Padel & Tennis — Jeux, sets, service, tie-breaks, avantage et Point en Or (Golden Point).\n• Basketball — Chronomètre, quart-temps, fautes, temps morts et horloge des 24/14 secondes.\n• Poker Director PRO — Blindes, antes, pauses et affichage serein pensé pour les tournois.\n• Boxe & HIIT — Rounds, repos, signal d'avertissement et lecture visuelle immédiate.\n• Billard & Jeux de Club — Esthétique feutrée adaptée aux lounges et salles privées.\n\n100 % HORS LIGNE & TÉLÉCOMMANDE 0 $ :\n• Gong et sirène WebAudio — Synthèse sonore instantanée hors ligne, sans téléchargement.\n• Télécommande QR Wi-Fi basique gratuite — +1/-1 et départ/pause du chrono depuis n'importe quel smartphone sur le réseau local.\n\nPERSONAL PRO, CLUB PRO & VENUE PACK :\nLa télécommande QR basique est gratuite. Club Pro débloque Match PIN, hockey/pénalités 2 min, règlements personnalisés, export CSV, tableaux de tournoi, blindes de poker et image de marque du club.\n• Personal Pro : $2.99/mois, $19.99/an (-44 %) ou $29.99 Lifetime.\n• Commercial Venue : $49.99/écran.\n• Atelier Venue Pack (Signage + Score) : $79.99 jusqu'à 3 TV / $99/an jusqu'à 5 TV.",
+      "keywords": "tableau,score,padel,tennis,basket,24s,poker,boxe,hiit,billard,chrono,qr,gong,club,tv",
+      "iap": {
+        "atelier_club_pro_monthly": {
+          "title": "Personal Pro Mensuel",
+          "description": "Débloquez Match PIN, hockey/2 min, règlements personnalisés, export CSV, tableaux, blindes et marque pendant 1 mois."
+        },
+        "atelier_club_pro_yearly": {
+          "title": "Personal Pro Annuel",
+          "description": "Accès annuel complet à Atelier Score Pro avec 44 % d'économie pour coachs et salles privées."
+        },
+        "atelier_club_pro_lifetime": {
+          "title": "Personal Pro Lifetime",
+          "description": "Achat unique sans abonnement. Licence Personal Pro permanente pour votre téléviseur personnel."
+        },
+        "atelier_commercial_venue": {
+          "title": "Commercial Venue (1 écran)",
+          "description": "Licence commerciale Club Pro permanente pour 1 écran avec droits publics, Match PIN, marque et CSV."
+        }
+      },
+      "platforms": {
+        "apple_tvos": "Mettez en avant le minimalisme Apple tvOS × Dieter Rams, la fluidité Siri Remote et la lisibilité 4K à 15 mètres.",
+        "google_play_tv": "Navigation D-pad soignée pour Android TV et Google TV avec appairage rapide par QR code local.",
+        "amazon_fire_tv": "Valorisez l'absence totale de compte cloud, la réactivité de la télécommande Fire TV et le gong hors ligne.",
+        "samsung_tizen": "Contraste équilibré pour clubs de padel lumineux et salles boutique équipées de téléviseurs Samsung.",
+        "lg_webos": "Compatibilité Magic Remote et télécommande classique pour salles de billard, boxe et fitness.",
+        "roku": "Positionnement clair autour de l'installation instantanée, du contrôle smartphone QR et d'une interface sans publicité."
+      }
+    },
+    "pt-BR": {
+      "title": "Atelier Score — Placar TV",
+      "subtitle": "Luxo discreto em cada quadra",
+      "promotionalText": "Transforme sua Smart TV em um placar elegante legível a 15 metros. Controle QR por Wi-Fi grátis, gongo WebAudio offline e modos de padel, basquete, pôquer e boxe.",
+      "shortDescription": "Placar TV premium: padel, basquete 24/14s, pôquer, boxe e controle QR Wi-Fi.",
+      "fullDescription": "Atelier Score (atelier · SCORE) transforma qualquer Smart TV em um placar de luxo discreto. Inspirado na precisão do Apple tvOS e no design industrial de Dieter Rams, ele substitui telas poluídas por tipografia apurada, superfícies calmas e leitura perfeita a 15 metros de distância.\n\nSem anúncios, sem contas e sem equipamentos extras — apenas desempenho imediato e estética impecável.\n\nMODOS PROFISSIONAIS:\n• Padel e Tênis — Games, sets, indicador de saque, tie-breaks, vantagem e Ponto de Ouro (Golden Point).\n• Basquete — Cronômetro, quartos, faltas, pedidos de tempo e relógio de posse 24/14 segundos.\n• Poker Director PRO — Níveis de blinds, antes, intervalos e visualização limpa para torneios.\n• Boxe e HIIT — Rounds, descanso, sino de aviso e troca de fase instantânea.\n• Sinuca e Esportes de Salão — Visual sofisticado para lounges, clubes e jogos privados.\n\nÁUDIO OFFLINE E CONTROLE GRATUITO:\n• Gongo e sirene WebAudio — Síntese acústica 100% offline com latência zero, sem downloads.\n• Controle QR Wi-Fi básico grátis — +1/-1 no placar e iniciar/pausar o cronômetro direto do celular na mesma rede local.\n\nPERSONAL PRO, CLUB PRO E VENUE PACK:\nO controle QR básico é grátis. O Club Pro libera Match PIN, hóquei/penalidades de 2 min, regulamentos personalizados, exportação CSV, chaves de torneio, blinds de pôquer e identidade do clube.\n• Personal Pro: $2.99/mês, $19.99/ano (economize 44%) ou $29.99 Lifetime.\n• Commercial Venue: $49.99/tela.\n• Atelier Venue Pack (Signage + Score): $79.99 até 3 TVs / $99/ano até 5 TVs.",
+      "keywords": "placar,padel,tenis,basquete,24s,poker,boxe,hiit,sinuca,timer,qr,controle,gongo,clube",
+      "iap": {
+        "atelier_club_pro_monthly": {
+          "title": "Personal Pro Mensal",
+          "description": "Libera Match PIN, hóquei/2 min, regras próprias, CSV, chaves de torneio, blinds e marca por um mês."
+        },
+        "atelier_club_pro_yearly": {
+          "title": "Personal Pro Anual",
+          "description": "Acesso anual completo ao Atelier Score Pro com 44% de economia para treinadores e quadras pessoais."
+        },
+        "atelier_club_pro_lifetime": {
+          "title": "Personal Pro Lifetime",
+          "description": "Compra única sem mensalidade. Licença Personal Pro permanente para sua TV doméstica."
+        },
+        "atelier_commercial_venue": {
+          "title": "Commercial Venue (1 tela)",
+          "description": "Licença comercial Club Pro permanente para 1 tela com exibição pública, Match PIN, marca e CSV."
+        }
+      },
+      "platforms": {
+        "apple_tvos": "Destaque o acabamento Apple tvOS × Dieter Rams, navegação Siri Remote e leitura em 4K a 15 metros.",
+        "google_play_tv": "Ótimo desempenho com D-pad em Android TV e Google TV, ideal para arenas de padel e beach/club lounges no Brasil.",
+        "amazon_fire_tv": "Foco em praticidade sem conta na nuvem, resposta rápida do controle Fire TV e gongo offline confiável.",
+        "samsung_tizen": "Alto contraste para quadras iluminadas e ambientes de hospitalidade em Smart TVs Samsung.",
+        "lg_webos": "Compatível com Magic Remote e controle padrão para estúdios de boxe/HIIT e salões de sinuca.",
+        "roku": "Comunicação direta sobre instalação rápida, controle pelo celular via QR Code e experiência livre de anúncios."
+      }
+    }
+  }
+}

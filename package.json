@@ -1,0 +1,14 @@
+{
+  "name": "atelier-score",
+  "version": "1.0.0",
+  "description": "Zero-dependency local Wi-Fi scoreboard and referee remote for Atelier Score",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/build-all.js",
+    "test": "node --test tests/rules.test.js tests/server-remote.test.js tests/platform-audit.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

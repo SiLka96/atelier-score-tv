@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="alabaster">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Условия использования — atelier · SCORE</title>
+  <meta name="description" content="Коммерческие условия использования и лицензирования atelier · SCORE, включая Club Pro, 7-дневный триал, автопродление и Venue Lifetime." />
+  <style>
+    :root,
+    [data-theme="alabaster"] {
+      --canvas: #EAE7E1;
+      --panel: #FAF8F5;
+      --glass: rgba(250, 248, 245, 0.84);
+      --ink: #262523;
+      --secondary: #6E6A63;
+      --hairline: rgba(38, 37, 35, 0.11);
+      --champagne: #A9814D;
+      --champagne-grad: linear-gradient(135deg, #D4B483 0%, #A9814D 100%);
+      --shadow: 0 18px 44px rgba(38, 37, 35, 0.08);
+    }
+
+    [data-theme="charcoal"] {
+      --canvas: #1C1B19;
+      --panel: #2C2A26;
+      --glass: rgba(44, 42, 38, 0.84);
+      --ink: #EFECE6;
+      --secondary: #9E988E;
+      --hairline: rgba(239, 236, 230, 0.11);
+      --shadow: 0 22px 54px rgba(0, 0, 0, 0.34);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Inter", system-ui, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+      transition: background 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: 15px;
+    }
+
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--champagne-grad); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+
+    .theme-btn {
+      appearance: none;
+      border: 1px solid var(--hairline);
+      background: var(--panel);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    main { padding: 48px 0 56px; }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 10px;
+    }
+
+    h1 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 10px; }
+    .meta { font-size: 13px; color: var(--secondary); margin-bottom: 28px; }
+
+    .doc-card {
+      background: var(--panel);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 { font-size: 19px; margin: 24px 0 8px; letter-spacing: -0.01em; }
+    h2:first-child { margin-top: 0; }
+    p, li { font-size: 14.5px; color: var(--secondary); margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    strong { color: var(--ink); }
+
+    .summary-box {
+      border-left: 3px solid var(--champagne);
+      background: rgba(212, 180, 131, 0.09);
+      padding: 14px 18px;
+      border-radius: 0 14px 14px 0;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    footer {
+      border-top: 1px solid var(--hairline);
+      padding: 28px 0 40px;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    .foot-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .foot-links a:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <span class="brand-dot"></span>
+        <span>atelier · SCORE</span>
+      </a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="./index.html">Табло</a>
+        <a href="./remote.html">Пульт</a>
+        <a href="./about.html">О продукте</a>
+        <a href="./install.html">Установка</a>
+        <a href="./privacy.html">Приватность</a>
+        <a class="active" href="./terms.html">Условия</a>
+      </nav>
+      <button class="theme-btn" id="themeToggle" type="button">Тёмный Charcoal</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="eyebrow">Commercial License &amp; Terms of Use</div>
+    <h1>Условия использования и лицензирования</h1>
+    <p class="meta">Актуальная редакция: декабрь 2026 · atelier · SCORE</p>
+
+    <article class="doc-card">
+      <div class="summary-box">
+        Настоящие условия регулируют использование программного обеспечения <strong>atelier · SCORE</strong>, включая бесплатный тариф Free, подписку <strong>Club Pro</strong> и разовую коммерческую лицензию <strong>Venue Lifetime</strong>.
+      </div>
+
+      <h2>1. Тарифные планы и 7-дневный пробный период</h2>
+      <ul>
+        <li><strong>Free ($0):</strong> базовое табло, стандартный таймер и темы оформления для личного некоммерческого использования.</li>
+        <li><strong>Club Pro — $2.99/мес:</strong> ежемесячная подписка с 7-дневным бесплатным пробным периодом (при первом оформлении).</li>
+        <li><strong>Club Pro — $19.99/год:</strong> годовая подписка с 7-дневным бесплатным пробным периодом и скидкой относительно помесячного тарифа.</li>
+        <li><strong>Venue Lifetime — $24.99 (разово):</strong> бессрочная коммерческая лицензия для одного клуба / зала / площадки на текущее поколение приложения.</li>
+      </ul>
+
+      <h2>2. Автопродление и отмена подписки</h2>
+      <p>
+        Подписки <strong>Club Pro</strong> продлеваются автоматически, если автопродление не отключено не менее чем за <strong>24 часа</strong>
+        до окончания текущего оплаченного или пробного периода. Списание средств происходит в течение 24 часов до окончания периода через
+        вашу учётную запись <strong>Apple App Store</strong> или <strong>Google Play</strong>.
+      </p>
+      <p>
+        Управлять подпиской и отключать автопродление вы можете в настройках аккаунта соответствующего магазина приложений.
+        Неиспользованная часть 7-дневного пробного периода сгорает после оформления платной подписки.
+      </p>
+
+      <h2>3. Права на коммерческий показ в залах</h2>
+      <p>
+        Действующая подписка <strong>Club Pro</strong> или разовая лицензия <strong>Venue Lifetime</strong> предоставляет неисключительное право
+        публично демонстрировать экран табло <strong>atelier · SCORE</strong> в спортивных клубах, падел/теннис-кортах, фитнес-студиях,
+        бильярдных залах и на локальных турнирах. Запрещается перепродавать, декомпилировать или распространять модифицированные копии продукта.
+      </p>
+
+      <h2>4. Ответственность</h2>
+      <p>
+        Приложение предоставляется по принципу «как есть» (<em>as is</em>). Разработчик не несёт ответственности за сбои стороннего оборудования,
+        локальной сети Wi-Fi, отключение питания ТВ или спорные судейские решения на турнирах.
+      </p>
+
+      <h2>5. Конфиденциальность</h2>
+      <p>
+        Использование приложения также регулируется нашей <a href="./privacy.html" style="text-decoration: underline; color: var(--ink);">Политикой конфиденциальности</a>,
+        основанной на архитектуре 100% Local-First без облачного трекинга.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <span>© atelier · SCORE — Local-First Smart TV Scoreboard</span>
+      <div class="foot-links">
+        <a href="./index.html">Табло</a>
+        <a href="./remote.html">Пульт</a>
+        <a href="./about.html">О продукте</a>
+        <a href="./install.html">Установка</a>
+        <a href="./privacy.html">Приватность</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var saved = null;
+      try { saved = localStorage.getItem("atelier_theme"); } catch (e) {}
+      function apply(theme) {
+        var next = theme === "charcoal" ? "charcoal" : "alabaster";
+        root.setAttribute("data-theme", next);
+        btn.textContent = next === "charcoal" ? "Светлый Alabaster" : "Тёмный Charcoal";
+        try { localStorage.setItem("atelier_theme", next); } catch (e) {}
+      }
+      apply(saved || "alabaster");
+      btn.addEventListener("click", function () {
+        apply(root.getAttribute("data-theme") === "charcoal" ? "alabaster" : "charcoal");
+      });
+    })();
+  </script>
+</body>
+</html>

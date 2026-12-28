@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="alabaster">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Установка — atelier · SCORE</title>
+  <meta name="description" content="Пошаговое руководство по установке atelier · SCORE: Web/PWA, локальный Wi-Fi пульт (node server.js), Android TV / Fire TV, Samsung Tizen, LG webOS, Roku и Apple tvOS." />
+  <style>
+    :root,
+    [data-theme="alabaster"] {
+      --canvas: #EAE7E1;
+      --panel: #FAF8F5;
+      --glass: rgba(250, 248, 245, 0.84);
+      --ink: #262523;
+      --secondary: #6E6A63;
+      --hairline: rgba(38, 37, 35, 0.11);
+      --champagne: #A9814D;
+      --champagne-grad: linear-gradient(135deg, #D4B483 0%, #A9814D 100%);
+      --code-bg: #EFECE6;
+      --shadow: 0 18px 44px rgba(38, 37, 35, 0.08);
+    }
+
+    [data-theme="charcoal"] {
+      --canvas: #1C1B19;
+      --panel: #2C2A26;
+      --glass: rgba(44, 42, 38, 0.84);
+      --ink: #EFECE6;
+      --secondary: #9E988E;
+      --hairline: rgba(239, 236, 230, 0.11);
+      --code-bg: #23211E;
+      --shadow: 0 22px 54px rgba(0, 0, 0, 0.34);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Inter", system-ui, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.6;
+      transition: background 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: 15px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--champagne-grad);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--ink); }
+
+    .theme-btn {
+      appearance: none;
+      border: 1px solid var(--hairline);
+      background: var(--panel);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .hero { padding: 52px 0 28px; }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+      margin-bottom: 12px;
+    }
+
+    .lead { color: var(--secondary); font-size: 16px; max-width: 62ch; }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+      margin: 24px 0 48px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .card h2 { font-size: 20px; letter-spacing: -0.015em; }
+
+    .pill {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      color: var(--secondary);
+    }
+
+    .pill.champagne {
+      background: var(--champagne-grad);
+      color: #1C1B19;
+      border-color: transparent;
+    }
+
+    ol, ul { padding-left: 20px; color: var(--secondary); font-size: 14px; }
+    li { margin-bottom: 7px; }
+    li strong { color: var(--ink); }
+
+    pre {
+      margin-top: 12px;
+      background: var(--code-bg);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink);
+    }
+
+    footer {
+      border-top: 1px solid var(--hairline);
+      padding: 28px 0 40px;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    .foot-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .foot-links a:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <span class="brand-dot"></span>
+        <span>atelier · SCORE</span>
+      </a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="./index.html">Табло</a>
+        <a href="./remote.html">Пульт</a>
+        <a href="./about.html">О продукте</a>
+        <a class="active" href="./install.html">Установка</a>
+        <a href="./privacy.html">Приватность</a>
+        <a href="./terms.html">Условия</a>
+      </nav>
+      <button class="theme-btn" id="themeToggle" type="button">Тёмный Charcoal</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Deployment &amp; Sideload Guide</div>
+      <h1>Установка atelier · SCORE на любую платформу</h1>
+      <p class="lead">
+        Все сборки работают полностью автономно без облачных серверов. Выберите вашу платформу и запустите табло за 2–5 минут.
+      </p>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>1. Web / PWA (Браузер на ПК, планшете или Smart TV)</h2>
+          <span class="pill champagne">Мгновенный старт</span>
+        </div>
+        <ol>
+          <li>Откройте <strong>./index.html</strong> в современном браузере (Chrome, Safari, Edge, Firefox или встроенный браузер ТВ).</li>
+          <li>Для полноэкранного режима нажмите <strong>F11</strong> (ПК) или добавьте страницу на главный экран (<strong>Add to Home Screen</strong>) для запуска как PWA.</li>
+          <li>WebAudio-звуки (гонг, сирена, свисток, 3-2-1, blind-up chime) автоматически активируются после первого нажатия любой кнопки.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>2. Локальный Wi-Fi пульт судьи (QR + $0 Server Cost)</h2>
+          <span class="pill">LAN Sync</span>
+        </div>
+        <ol>
+          <li>Убедитесь, что компьютер, Smart TV и смартфон подключены к <strong>одной сети Wi-Fi</strong>.</li>
+          <li>Запустите встроенный локальный сервер из папки проекта:</li>
+        </ol>
+        <pre>node server.js</pre>
+        <ol start="3" style="margin-top: 10px;">
+          <li>Откройте отображённый в консоли локальный адрес на экране ТВ.</li>
+          <li>Отсканируйте QR-код на табло камерой смартфона (откроется <strong>./remote.html</strong>). При необходимости задайте 4-значный локальный PIN в настройках ТВ.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>3. Android TV / Google TV / Amazon Fire TV</h2>
+          <span class="pill">SDK 35 · Play Billing 7.1.1</span>
+        </div>
+        <ol>
+          <li><strong>Google Play:</strong> найдите <em>atelier · SCORE</em> в каталоге приложений на Android TV / Google TV и нажмите «Установить».</li>
+          <li><strong>Sideload (.apk):</strong> включите «Неизвестные источники» в настройках безопасности ТВ/приставки, скопируйте APK на устройство (флешка или ADB) и установите:</li>
+        </ol>
+        <pre>adb connect &lt;TV_IP&gt;:5555
+adb install -r atelier-score-tv.apk</pre>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>4. Samsung Tizen Smart TV (.wgt)</h2>
+          <span class="pill">Tizen CLI</span>
+        </div>
+        <ol>
+          <li>Включите <strong>Developer Mode</strong> на телевизоре Samsung (Apps → <code>12345</code> → Developer Mode: On → укажите IP компьютера).</li>
+          <li>Подключитесь к ТВ и установите пакет <code>.wgt</code> через Tizen Studio / CLI:</li>
+        </ol>
+        <pre>sdb connect &lt;TV_IP&gt;
+tizen install -n atelier-score.wgt -t &lt;DEVICE_NAME&gt;</pre>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>5. LG webOS Smart TV (.ipk)</h2>
+          <span class="pill">ares-cli</span>
+        </div>
+        <ol>
+          <li>Установите приложение <strong>Developer Mode</strong> из LG Content Store, авторизуйтесь и включите <strong>Key Server</strong>.</li>
+          <li>Установите пакет <code>.ipk</code> с помощью <code>ares-cli</code>:</li>
+        </ol>
+        <pre>ares-setup-device
+ares-install -d &lt;TV_ALIAS&gt; atelier-score.ipk</pre>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>6. Roku (.zip) и Apple tvOS</h2>
+          <span class="pill">Planned 1.1</span>
+        </div>
+        <ul>
+          <li><strong>Roku:</strong> включите Developer Mode на приставке, откройте веб-интерфейс Roku по локальному IP и загрузите подписанный архив <code>atelier-score-roku.zip</code>.</li>
+          <li><strong>Apple tvOS:</strong> нативная сборка на <strong>SwiftUI + StoreKit 2</strong> устанавливается через App Store или TestFlight на Apple TV 4K / HD.</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <span>© atelier · SCORE — Local-First Smart TV Scoreboard</span>
+      <div class="foot-links">
+        <a href="./index.html">Табло</a>
+        <a href="./remote.html">Пульт</a>
+        <a href="./about.html">О продукте</a>
+        <a href="./privacy.html">Приватность</a>
+        <a href="./terms.html">Условия</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var saved = null;
+      try { saved = localStorage.getItem("atelier_theme"); } catch (e) {}
+      function apply(theme) {
+        var next = theme === "charcoal" ? "charcoal" : "alabaster";
+        root.setAttribute("data-theme", next);
+        btn.textContent = next === "charcoal" ? "Светлый Alabaster" : "Тёмный Charcoal";
+        try { localStorage.setItem("atelier_theme", next); } catch (e) {}
+      }
+      apply(saved || "alabaster");
+      btn.addEventListener("click", function () {
+        apply(root.getAttribute("data-theme") === "charcoal" ? "alabaster" : "charcoal");
+      });
+    })();
+  </script>
+</body>
+</html>

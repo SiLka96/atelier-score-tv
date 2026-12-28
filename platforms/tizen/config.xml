@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="https://atelier.score/tv"
+        version="1.0.0"
+        viewmodes="maximized">
+    <tizen:application id="atlrScore0.AtelierScore"
+                       package="atlrScore0"
+                       required_version="5.0" />
+    <content src="index.html" />
+    <feature name="http://tizen.org/feature/screen.size.all" />
+    <feature name="http://tizen.org/feature/screen.size.normal.1080.1920" />
+    <icon src="assets/icons/tizen-icon-117.png" />
+    <name>Atelier Score</name>
+    <description>Quiet-luxury Swiss chronometer and universal sports, fitness, and tabletop scoreboard for Samsung Smart TV.</description>
+    <author href="https://atelier.score">Atelier Score</author>
+    <tizen:profile name="tv-samsung" />
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice" />
+    <tizen:privilege name="http://tizen.org/privilege/internet" />
+    <tizen:setting screen-orientation="landscape"
+                   context-menu="disable"
+                   background-support="disable"
+                   encryption="disable"
+                   install-location="auto"
+                   hwkey-event="enable" />
+    <access origin="*" subdomains="true" />
+</widget>
