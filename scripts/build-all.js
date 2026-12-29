@@ -356,44 +356,20 @@ function main() {
   // 4. LG webOS (.ipk = GNU ar archive: debian-binary, control.tar.gz, data.tar.gz)
   const appId = 'com.atelier.score';
   const appVersion = '1.0.0';
-  const installedSizeKb = Math.max(1, Math.ceil(webTotalBytes / 1024));
-  const controlText = [
-    `Package: ${appId}`,
-    `Version: ${appVersion}`,
-    'Section: misc',
-    'Priority: optional',
-    'Architecture: all',
-    `Installed-Size: ${installedSizeKb}`,
-    'Maintainer: Atelier Score <hello@atelier.score>',
-    'Description: Quiet-luxury Swiss chronometer and universal scoreboard for LG webOS Smart TV.',
-    'webOS-Package-Format-Version: 2',
-    '',
-  ].join('\n');
+  const appBase = `usr/palm/applications/${appId}`;
+  const pkgBase = `usr/palm/packages/${appId}`;
 
-  const controlTarGz = createTarGzBuffer([
-    { name: './control', type: 'file', data: Buffer.from(controlText, 'utf8') },
-  ]);
-
-  const dataBase = `./usr/palm/applications/${appId}`;
-  const dataEntries = [
-    { name: './usr', type: 'dir' },
-    { name: './usr/palm', type: 'dir' },
-    { name: './usr/palm/applications', type: 'dir' },
-    { name: dataBase, type: 'dir' },
-  ];
-  const seenDirs = new Set(dataEntries.map((e) => e.name));
+  const appFileEntries = [];
+  const nestedDirs = new Set();
   const addDataFile = (relPath, data) => {
     const cleanRel = relPath.replace(/\\/g, '/').replace(/^\/+/, '');
     const parts = cleanRel.split('/');
-    let cur = dataBase;
+    let cur = appBase;
     for (let i = 0; i < parts.length - 1; i++) {
       cur = `${cur}/${parts[i]}`;
-      if (!seenDirs.has(cur)) {
-        seenDirs.add(cur);
-        dataEntries.push({ name: cur, type: 'dir' });
-      }
+      nestedDirs.add(cur);
     }
-    dataEntries.push({ name: `${dataBase}/${cleanRel}`, type: 'file', data });
+    appFileEntries.push({ name: `${appBase}/${cleanRel}`, type: 'file', data });
   };
 
   for (const wf of webFiles) {
@@ -410,6 +386,43 @@ function main() {
   if (fs.existsSync(webosIcon130)) {
     addDataFile('largeIcon.png', fs.readFileSync(webosIcon130));
   }
+
+  const pkgInfoBuf = Buffer.from(
+    JSON.stringify({ id: appId, version: appVersion, app: appId }, null, 2) + '\n',
+    'utf8'
+  );
+  const totalDataBytes =
+    appFileEntries.reduce((acc, f) => acc + f.data.length, 0) + pkgInfoBuf.length;
+
+  const controlText = [
+    `Package: ${appId}`,
+    `Version: ${appVersion}`,
+    'Section: misc',
+    'Priority: optional',
+    'Architecture: all',
+    `Installed-Size: ${totalDataBytes}`,
+    'Maintainer: N/A <nobody@example.com>',
+    'Description: This is a webOS application.',
+    'webOS-Package-Format-Version: 2',
+    'webOS-Packager-Version: x.y.x',
+    '',
+  ].join('\n');
+
+  const controlTarGz = createTarGzBuffer([
+    { name: 'control', type: 'file', data: Buffer.from(controlText, 'utf8') },
+  ]);
+
+  const dataEntries = [
+    { name: 'usr', type: 'dir' },
+    { name: 'usr/palm', type: 'dir' },
+    { name: 'usr/palm/applications', type: 'dir' },
+    { name: appBase, type: 'dir' },
+    ...[...nestedDirs].sort().map((d) => ({ name: d, type: 'dir' })),
+    { name: 'usr/palm/packages', type: 'dir' },
+    { name: pkgBase, type: 'dir' },
+    ...appFileEntries,
+    { name: `${pkgBase}/packageinfo.json`, type: 'file', data: pkgInfoBuf },
+  ];
 
   const dataTarGz = createTarGzBuffer(dataEntries);
   const ipkBuf = createArBuffer([

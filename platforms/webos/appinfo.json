@@ -5,17 +5,10 @@
   "type": "web",
   "main": "index.html",
   "title": "Atelier Score",
-  "appDescription": "Quiet-luxury Swiss chronometer and universal scoreboard for LG webOS Smart TV.",
-  "icon": "assets/icons/webos-icon-80.png",
-  "largeIcon": "assets/icons/webos-large-icon-130.png",
-  "bgColor": "#1C1B19",
-  "iconColor": "#EAE7E1",
   "resolution": "1920x1080",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#1C1B19",
   "disableBackHistoryAPI": true,
-  "handlesRelaunch": true,
-  "transparent": false,
-  "requiredPermissions": [
-    "time.query",
-    "activity.operation"
-  ]
+  "requiredACG": []
 }
