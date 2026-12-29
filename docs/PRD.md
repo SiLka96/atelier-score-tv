@@ -1,161 +1,160 @@
 # Product Requirements Document (PRD) — atelier · SCORE
 
-**Версия:** 1.0  
-**Статус:** Commercial Release Specification  
-**Бренд:** `atelier · SCORE` (Atelier Score)  
-**Категория:** Multi-platform Smart TV Scoreboard & Venue Timer  
-**Принцип:** Local-First · Zero Cloud Cost · Quiet Luxury  
+**Version:** 1.0  
+**Status:** Commercial Release Specification  
+**Brand:** `atelier · SCORE` (Atelier Score)  
+**Category:** Multi-platform Smart TV Scoreboard & Venue Timer  
+**Principle:** Local-First · Zero Cloud Cost · Quiet Luxury  
 
 ---
 
-## 1. Позиционирование продукта / Product Positioning
+## 1. Product Positioning
 
-**`atelier · SCORE`** — коммерческое мультиплатформенное табло для Smart TV и больших экранов, созданное на пересечении трёх дизайн-культур:
+**`atelier · SCORE`** is a commercial multi-platform scoreboard for Smart TVs and large-format displays, crafted at the intersection of three design disciplines:
 
-- **Apple tvOS** — 10-футовая навигация сфокусированными карточками, мягкое стекло, мгновенная читаемость с 3–10 метров.
-- **Dieter Rams** — честная функциональность без визуального шума, максимум пользы на квадратный сантиметр экрана.
-- **Swiss Chronometry** — строгая модульная сетка, моноширинные табличные цифры (`tabular-nums`), выверенные интервалы и тактильная акустическая обратная связь.
+- **10-Foot TV Ergonomics** — focus-driven card navigation, calm glass surfaces, instant legibility from 3–15 meters.
+- **Dieter Rams** — honest functionality with zero visual clutter, maximizing clarity per square centimeter.
+- **Swiss Chronometry** — strict modular grid, tabular numerals (`tabular-nums`), balanced spacing, and tactile acoustic feedback.
 
-Ключевое отличие от перегруженных бесплатных табло: **спокойная премиальная эстетика («quiet luxury»)**, которая гармонично смотрится на 65–85″ OLED/QLED-панелях в клубных лаунжах, падел-кортах и домашних гостиных, не превращая интерьер в кислотный рекламный щит.
+Key differentiator vs cluttered free scoreboards: **quiet-luxury aesthetics** that integrate naturally on 65–85" OLED/QLED panels inside club lounges, padel courts, and living rooms without turning the interior into a loud ad board.
 
-### Цветовая архитектура (Atelier Design Tokens)
+### Color Architecture (Atelier Design Tokens)
 
-| Токен | Light Alabaster (по умолчанию) | Warm Charcoal (тёмный режим) |
+| Token | Light Alabaster (Default) | Warm Charcoal (Dark Mode) |
 | :--- | :--- | :--- |
-| Canvas (фон) | `#EAE7E1` | `#1C1B19` |
-| Panel (панели) | `#FAF8F5` | `#2C2A26` |
-| Glass (стекло) | `rgba(250, 248, 245, 0.84)` | `rgba(44, 42, 38, 0.84)` |
-| Primary Ink (текст) | `#262523` | `#EFECE6` |
-| Secondary Ink (подписи) | `#6E6A63` | `#9E988E` |
-| Hairline (границы) | `rgba(38, 37, 35, 0.11)` | `rgba(239, 236, 230, 0.11)` |
+| Canvas | `#EAE7E1` | `#1C1B19` |
+| Panel | `#FAF8F5` | `#2C2A26` |
+| Glass | `rgba(250, 248, 245, 0.84)` | `rgba(44, 42, 38, 0.84)` |
+| Primary Ink | `#262523` | `#EFECE6` |
+| Secondary Ink | `#6E6A63` | `#9E988E` |
+| Hairline | `rgba(38, 37, 35, 0.11)` | `rgba(239, 236, 230, 0.11)` |
 
-**Матовые пастельные акценты команд:**
+**Matte Pastel Team Accents:**
 - Terracotta Clay `#C86D51` · Slate Mist Blue `#5B7C99` · Sage Olive `#6E8B74` · Warm Sand `#C5A880` · Lavender `#8A7CA8` · Matcha `#7E9C6B`
 
 **Club Pro (Brushed Champagne):**
-- Акцент: `#A9814D` / `#D4B483`
-- Градиент: `linear-gradient(135deg, #D4B483 0%, #A9814D 100%)`
+- Accent: `#A9814D` / `#D4B483`
+- Gradient: `linear-gradient(135deg, #D4B483 0%, #A9814D 100%)`
 
 ---
 
-## 2. Целевые сегменты / Target Segments
+## 2. Target Segments
 
-| Сегмент | Сценарии использования | Ключевая ценность |
+| Segment | Use Cases | Core Value |
 | :--- | :--- | :--- |
-| **Падел / Теннис / Бокс / HIIT клубы** | Таймеры раундов, перерывов, счёт сетов и геймов, групповые тренировки | Быстрый запуск с пульта TV, громкий бронзовый гонг и 3-2-1 отсчёт, премиальный вид в студии |
-| **Баскетбол / Волейбол / Футзал** | Четверти и таймы, фолы, тайм-ауты, владение / shot clock, подача | Крупные `tabular-nums` цифры, видимые с противоположного конца площадки |
-| **Бильярдные / Снукер-клубы** | Счёт фреймов, серии (breaks), таймер матча или партии | Приглушённая тема Warm Charcoal, не слепит игроков в полутёмном зале |
-| **Домашние покерные турниры** | Блайнд-структура, анте, текущий и следующий уровень, перерывы, количество игроков, призовой фонд | Дилер управляет столом со смартфона по QR без интернета; деликатный сигнал смены блайндов |
+| **Padel / Tennis / Boxing / HIIT Clubs** | Round & rest timers, set/game counters, group sessions | Fast TV remote launch, resonant bronze gong & 3-2-1 countdown, gallery-grade look |
+| **Basketball / Volleyball / Futsal** | Quarters & halves, fouls, timeouts, 24/14s shot clock, serve indicator | Large `tabular-nums` digits readable across the full court |
+| **Billiards / Snooker Lounges** | Frame counters, breaks, match timer | Low-glare Warm Charcoal theme suited for dimly lit lounges |
+| **Home Poker Tournaments** | Blind structure, antes, current/next level, breaks, player count, prize pool | Dealer controls the table from a phone via QR with zero internet; gentle blind-up chime |
 
 ---
 
-## 3. Двухуровневая 10-футовая UX-архитектура (Smart TV)
+## 3. Two-Tier 10-Foot UX Architecture (Smart TV)
 
-Интерфейс спроектирован строго под D-pad пульта (↑ ↓ ← →, OK, Back, Menu) без обязательного использования мыши или сенсорного экрана.
+Designed strictly for D-pad remote control (Up / Down / Left / Right, OK, Back, Menu) with no mouse or touchscreen required.
 
-### Уровень 1 — Главный экран (10-Foot Dashboard)
-1. **Header (верхняя полоса):**
-   - Логотип `atelier · SCORE` и текущий статус лицензии (Free / Club Pro).
-   - Быстрый индикатор локального Wi-Fi пульта (QR-бейдж).
-   - Переключатель темы (`Alabaster` / `Charcoal`) и локальные системные часы.
-2. **Primary Cards Row (`1×4` сетка):**
-   - Четыре фокусных карточки основных режимов для мгновенного старта в 1 клик с пульта:
-     1. **Универсальное табло** (Счёт + таймер для зала)
-     2. **Ракеточные и игровые** (Падел, Теннис, Баскетбол, Волейбол, Футзал)
-     3. **Интервалы и ринг** (Бокс, HIIT, Табата, EMOM)
-     4. **Покер-директор** (Уровни блайндов, анте, таймер перерывов)
+### Tier 1 — Primary Dashboard (10-Foot Home)
+1. **Header Bar:**
+   - `atelier · SCORE` wordmark and license badge (Free / Club Pro).
+   - Local Wi-Fi remote status indicator (QR badge).
+   - Theme switcher (`Alabaster` / `Charcoal`) and local system clock.
+2. **Primary Cards Row (`1×4` Grid):**
+   - Four focusable cards for 1-click remote launch:
+     1. **Universal Scoreboard** (Score + venue timer)
+     2. **Racket & Team Sports** (Padel, Tennis, Basketball, Volleyball, Futsal)
+     3. **Intervals & Ring** (Boxing, HIIT, Tabata, EMOM)
+     4. **Poker Director** (Blind levels, antes, break timer)
 3. **Bottom Quick Presets & Remote Legend:**
-   - Горизонтальная лента избранных пресетов для старта без открытия меню.
-   - Лаконичная легенда кнопок пульта (`←→ Выбор` · `OK Старт` · `Menu Все режимы` · `Q QR-пульт`).
+   - Horizontal strip of featured presets for instant start without opening menus.
+   - Concise remote hint bar (`Left/Right Select` · `OK Start` · `Menu All Modes` · `Q QR Remote`).
 
-### Уровень 2 — Вторичная выдвижная панель (3-Tab Secondary Drawer)
-Открывается кнопкой `Menu` / `↓` и не перегружает главный экран:
-- **Вкладка 1 — Специальные дисциплины и плей-офф сетка:** расширенные режимы (Снукер, Бильярд, Настольный теннис, Дартс, Бадминтон, Водное поло) и турнирная сетка плей-офф (Play-off Bracket на 4 / 8 / 16 участников).
-- **Вкладка 2 — 20 пресетов в 3 колонках:** готовые профили (например, *Падел Bo3*, *Бокс 12×3 мин*, *HIIT 40/20*, *Футзал 2×20 мин*, *Баскетбол 4×10 мин*, *Покер Turbo 10 мин* и др.) с возможностью мгновенного запуска.
-- **Вкладка 3 — Настройки ТВ:** тема (Alabaster / Charcoal / Auto), выбор пастельной пары цветов команд, громкость и пресет WebAudio-акустики, защита от выгорания OLED (деликатный pixel-shift), опциональный 4-значный PIN для пульта и управление подпиской Club Pro.
-
----
-
-## 4. Пульт судьи и дилера по локальному Wi-Fi ($0 Server Cost)
-
-- **Точка входа:** экран ТВ отображает QR-код с локальным URL (`http://<LAN_IP>:<PORT>/remote.html` или `./remote.html` в веб-сборке).
-- **Zero-Cloud Architecture:** вся синхронизация происходит напрямую внутри локальной сети (LAN) через встроенный лёгкий сервер (`node server.js` с WebSocket/HTTP SSE) — **$0 затрат на облачные серверы**, нулевая зависимость от внешнего интернета, минимальная задержка (< 50 мс).
-- **Защита доступа:** опциональный **4-значный локальный PIN-код**, задаваемый на ТВ, чтобы зрители не могли случайно изменить счёт или сбросить таймер.
-- **Возможности смартфона:**
-  - `+1 / -1` счёт, переключение сетов/четвертей/раундов, тайм-ауты и фолы.
-  - Старт / пауза / сброс таймера, переход на следующий уровень блайндов в покере.
-  - Ручной вызов звуковых сигналов (гонг, сирена, свисток).
-  - Тактильный отклик и автоматическая синхронизация темы с ТВ.
+### Tier 2 — Secondary Slide-Over Drawer (3-Tab Drawer)
+Opened via `Menu` / `Down` so the primary view stays uncluttered:
+- **Tab 1 — Specialty Disciplines & Play-Off Bracket:** Extended modes (Snooker, Billiards, Table Tennis, Darts, Badminton, Water Polo) and tournament bracket view (4 / 8 / 16 participants).
+- **Tab 2 — 20 Presets in 3 Columns:** Ready-to-play rule profiles (e.g., *Padel Bo3*, *Boxing 12×3 min*, *HIIT 40/20*, *Futsal 2×20 min*, *Basketball 4×10 min*, *Poker Turbo 10 min*) for instant launch.
+- **Tab 3 — TV Settings:** Theme (Alabaster / Charcoal / Auto), pastel team color pair, WebAudio volume & sound preset, OLED burn-in protection (gentle pixel-shift), optional 4-digit Match PIN, and Club Pro subscription management.
 
 ---
 
-## 5. Автономный WebAudio акустический движок
+## 4. Local Wi-Fi Referee & Dealer Remote ($0 Server Cost)
 
-Встроенный синтезатор на базе `Web Audio API` генерирует фирменные звуки без загрузки внешних MP3/WAV файлов (работает 100% офлайн):
+- **Entry Point:** The TV screen renders a QR code pointing to the local URL (`http://<LAN_IP>:<PORT>/remote.html`, or `./remote.html` in the web bundle).
+- **Zero-Cloud Architecture:** All synchronization happens directly inside the local network (LAN) via the embedded lightweight server (`node server.js` using WebSocket/HTTP SSE) — **$0 cloud server cost**, zero dependency on external internet, sub-50 ms latency.
+- **Access Control:** Optional **4-digit local Match PIN** configured on the TV so spectators cannot accidentally modify the score or reset the clock.
+- **Phone Controls:**
+  - `+1 / -1` scoring, set/quarter/round switching, timeouts, and fouls.
+  - Timer start / pause / reset and next poker blind level.
+  - Manual audio cues (gong, siren, whistle).
+  - Haptic feedback and automatic theme sync with the TV.
 
-| Сигнал | Акустический профиль | Назначение |
+---
+
+## 5. Offline WebAudio Acoustic Engine
+
+Built-in `Web Audio API` synthesizer generates signature venue sounds with zero external MP3/WAV downloads (100% offline):
+
+| Cue | Acoustic Profile | Purpose |
 | :--- | :--- | :--- |
-| **Бронзовый гонг** | Гармонический звон с плавным затуханием | Старт и конец раунда в боксе, HIIT, кроссфите |
-| **Баскетбольная сирена** | Плотный аналоговый тембр без резкого клиппинга | Окончание четверти / тайма / матча |
-| **Судейский свисток** | Модулированный тон с естественной атакой | Начало/остановка игры, фол, тайм-аут |
-| **Отсчёт 3-2-1** | Сухие швейцарские тик-тоны (pips) | Последние секунды раунда, подачи или отдыха |
-| **Blind-Up Chime** | Мягкий двухнотный колокольчик | Повышение уровня блайндов в покер-турнире |
+| **Bronze Gong** | Harmonic bell resonance with smooth decay | Start & end of rounds in boxing, HIIT, CrossFit |
+| **Basketball Siren** | Rich analog tone without harsh clipping | End of quarter / half / match |
+| **Referee Whistle** | Modulated tone with crisp attack | Start/stop play, foul, timeout |
+| **3-2-1 Countdown** | Dry Swiss chronometer pips | Final seconds of a round, serve, or rest |
+| **Blind-Up Chime** | Soft two-note chime | Poker blind level increase |
 
 ---
 
-## 6. Монетизация и воронка конверсии / Monetization & Conversion Funnel
+## 6. Monetization & Conversion Funnel
 
-### Тарифные планы
+### Pricing Plans
 
-| План | Цена | Пробный период | Назначение |
+| Plan | Price | Trial | Purpose |
 | :--- | :--- | :--- | :--- |
-| **Free** | `$0` | — | Основное табло, базовые звуки, 1 пресет на категорию и базовый Wi-Fi QR-пульт (`+1/-1` и старт/пауза таймера) |
-| **Personal Pro (Monthly)** | `$2.99/мес` | `7 дней бесплатно` | Гибкий доступ для личного использования, тренеров и домашних турниров |
-| **Personal Pro (Annual)** | `$19.99/год` | `7 дней бесплатно` | Основной рекомендуемый личный план (экономия ~44% vs помесячная оплата) |
-| **Personal Pro (Lifetime)** | `$29.99` (разово) | — | Разовая покупка навсегда для домашнего ТВ |
-| **Commercial Venue** | `$49.99/экран` (разово) | — | Коммерческая лицензия Club Pro для одного зала / клуба на ТВ без подписок |
-| **Atelier Venue Pack (Signage + Score)** | `$79.99` (до 3 ТВ) / `$99/год` (до 5 ТВ) | — | Кросс-продуктовый бандл **Atelier Signage + Atelier Score** для клубов, кафе-лаунжей и спортивных площадок |
+| **Free** | `$0` | — | Core scoreboard, basic cues, 1 preset per category, and basic Wi-Fi QR remote (`+1/-1` & timer start/pause) |
+| **Personal Pro (Monthly)** | `$2.99/mo` | `7-day free trial` | Flexible access for personal use, coaches, and home tournaments |
+| **Personal Pro (Annual)** | `$19.99/yr` | `7-day free trial` | Recommended personal plan (~44% savings vs monthly) |
+| **Personal Pro (Lifetime)** | `$29.99` (one-time) | — | Permanent unlock for home TVs |
+| **Commercial Venue** | `$49.99/screen` (one-time) | — | Commercial Club Pro license for a single venue screen with no recurring fees |
+| **Atelier Venue Pack (Signage + Score)** | `$79.99` (up to 3 TVs) / `$99/yr` (up to 5 TVs) | — | Cross-product bundle combining **Atelier Signage + Atelier Score** for clubs, cafes, and sports arenas |
 
-### Сравнение Free vs Club Pro
+### Free vs Club Pro Comparison
 
-| Возможность | Free | Club Pro / Commercial Venue |
+| Capability | Free | Club Pro / Commercial Venue |
 | :--- | :---: | :---: |
-| Основное табло и 10-футовая навигация | Да | Да |
-| Темы Light Alabaster и Warm Charcoal | Да | Да |
-| Базовый WebAudio (таймер и 3-2-1 отсчёт) | Да | Да |
-| Базовый Wi-Fi QR-пульт (`+1/-1` и старт/пауза таймера) | **Да** | Да |
-| Защита пульта Match PIN (4-значный PIN) | — | **Да** |
-| Хоккей и 2-минутные удаления / штрафы | — | **Да** |
-| Кастомные регламенты матча | — | **Да** |
-| Экспорт протокола матча в CSV | — | **Да** |
-| Все 20 пресетов, спец. дисциплины и турнирные сетки (Play-off Bracket) | — | **Да** |
-| Покер-директор (структура блайндов, анте и перерывы) | — | **Да** |
-| Брендинг клуба (фирменные названия, логотип и бренд-цвет зала) | — | **Да** |
-| Права на коммерческий публичный показ в клубе | — | Commercial Venue / Venue Pack |
+| Core scoreboard & 10-foot navigation | Yes | Yes |
+| Light Alabaster & Warm Charcoal themes | Yes | Yes |
+| Basic WebAudio (timer & 3-2-1 pips) | Yes | Yes |
+| Basic Wi-Fi QR remote (`+1/-1` & timer start/pause) | **Yes** | Yes |
+| Match PIN remote protection (4-digit PIN) | — | **Yes** |
+| Hockey & 2-minute penalty timers | — | **Yes** |
+| Custom match regulations | — | **Yes** |
+| CSV match protocol export | — | **Yes** |
+| All 20 presets, specialty sports & Play-Off Brackets | — | **Yes** |
+| Poker Director (blind structure, antes & breaks) | — | **Yes** |
+| Club branding (custom venue name, logo & color) | — | **Yes** |
+| Commercial public-display rights | — | Commercial Venue / Venue Pack |
 
-### Трёхшаговая воронка конверсии (Value-First Funnel)
-1. **15-секундное полноэкранное живое DEMO PRO:** при выборе PRO-режима пользователь видит свой реальный экран в полном качестве (пастельные акценты, сетка плей-офф, бренд зала) в течение 15 секунд без блокирующего пейволла.
-2. **Плавающая шампань-панель (Floating Champagne Bar):** в нижней части экрана появляется деликатная полоса в цвете `#D4B483 → #A9814D` с обратным отсчётом демо и кнопкой `Открыть Club Pro`.
-3. **Модальное окно Free vs Club Pro:** лаконичное сравнение тарифов (`Personal Pro`: `$2.99/мес`, `$19.99/год`, `$29.99` Lifetime; `Commercial Venue`: `$49.99/экран`; бандл `Atelier Venue Pack`: `$79.99` до 3 ТВ / `$99/год` до 5 ТВ) с прозрачными условиями отмены и биллингом соответствующей платформы (App Store / Google Play / Direct).
+### Three-Step Value-First Conversion Funnel
+1. **15-Second Fullscreen Live DEMO PRO:** Selecting a PRO mode lets the user experience the real screen in full fidelity (pastel accents, play-off bracket, club branding) for 15 seconds with no hard paywall.
+2. **Floating Champagne Bar:** A subtle bottom bar in `#D4B483 → #A9814D` shows the live demo countdown and an `Unlock Club Pro` button.
+3. **Free vs Club Pro Modal:** Clear plan comparison (`Personal Pro`: `$2.99/mo`, `$19.99/yr`, `$29.99` Lifetime; `Commercial Venue`: `$49.99/screen`; cross-bundle `Atelier Venue Pack`: `$79.99` up to 3 TVs / `$99/yr` up to 5 TVs) with transparent cancellation terms and native platform billing (Google Play / Direct).
 
 ---
 
-## 7. Мультиплатформенная матрица / Multi-Platform Matrix
+## 7. Multi-Platform Matrix
 
-| Платформа | Технологический стек | Формат сборки | Оплата / Биллинг | Статус |
+| Platform | Tech Stack | Package Format | Billing | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Web / PWA** | Vanilla HTML/CSS/JS, WebAudio, Service Worker | Статический бандл + `node server.js` (LAN QR) | Direct / Club License Key | Release 1.0 |
+| **Web / PWA** | Vanilla HTML/CSS/JS, WebAudio, Service Worker | Static bundle + `node server.js` (LAN QR) | Direct / Club License Key | Release 1.0 |
 | **Android TV / Google TV / Fire TV** | Android SDK 35 (WebView / Leanback wrapper) | `.apk` / `.aab` | Google Play Billing `7.1.1` | Release 1.0 |
 | **Samsung Tizen** | Tizen Web Application | `.wgt` | Samsung Checkout / Key | Release 1.0 |
 | **LG webOS** | webOS Web App | `.ipk` | LG Seller Lounge / Key | Release 1.0 |
 | **Roku** | BrightScript / SceneGraph | `.zip` | Roku Pay / Key | Planned 1.1 |
-| **Apple tvOS** | SwiftUI + StoreKit 2 | `.ipa` (tvOS) | App Store / StoreKit 2 | Planned 1.1 |
 
 ---
 
-## 8. Нефункциональные требования (NFR)
+## 8. Non-Functional Requirements (NFR)
 
-- **100% Local-First и приватность:** ноль сторонних SDK аналитики, ноль облачных баз данных, ноль CDN-шрифтов или внешних скриптов.
-- **Производительность:** стабильные 60 FPS на бюджетных TV-боксах и встроенных Smart TV браузерах; нулевое смещение раскладки (tabular-nums).
-- **Доступность и читаемость:** высокий контраст текста (≥ 7:1 для счёта), поддержка фокуса с клавиатуры и D-pad пульта.
-- **Надёжность офлайн:** полный запуск и работа таймеров, звуков и пресетов без подключения к интернету.
+- **100% Local-First & Private:** Zero third-party analytics SDKs, zero cloud databases, zero CDN fonts or external scripts.
+- **Performance:** Smooth 60 FPS on budget TV boxes and built-in Smart TV browsers; zero layout shift (`tabular-nums`).
+- **Accessibility & Legibility:** High contrast (≥ 7:1 for score digits), full keyboard and D-pad focus navigation.
+- **Offline Reliability:** Complete launch and operation of timers, acoustics, and presets without an internet connection.

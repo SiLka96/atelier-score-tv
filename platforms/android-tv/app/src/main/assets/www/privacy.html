@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru" data-theme="alabaster">
+<html lang="en" data-theme="alabaster">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Политика конфиденциальности — atelier · SCORE</title>
-  <meta name="description" content="100% Local-First политика конфиденциальности atelier · SCORE. Ноль облачного трекинга, ноль телеметрии, соответствие GDPR, CCPA, App Store и Google Play." />
+  <title>Privacy Policy — atelier · SCORE</title>
+  <meta name="description" content="100% Local-First privacy policy for atelier · SCORE. Zero cloud tracking, zero telemetry, GDPR, CCPA, and Google Play compliant." />
   <style>
     :root,
     [data-theme="alabaster"] {
@@ -32,7 +32,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Inter", system-ui, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", system-ui, sans-serif;
       background: var(--canvas);
       color: var(--ink);
       line-height: 1.65;
@@ -154,62 +154,62 @@
         <span class="brand-dot"></span>
         <span>atelier · SCORE</span>
       </a>
-      <nav class="nav-links" aria-label="Основная навигация">
-        <a href="./index.html">Табло</a>
-        <a href="./remote.html">Пульт</a>
-        <a href="./about.html">О продукте</a>
-        <a href="./install.html">Установка</a>
-        <a class="active" href="./privacy.html">Приватность</a>
-        <a href="./terms.html">Условия</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html">Scoreboard</a>
+        <a href="./remote.html">Remote</a>
+        <a href="./about.html">About</a>
+        <a href="./install.html">Install</a>
+        <a class="active" href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
       </nav>
-      <button class="theme-btn" id="themeToggle" type="button">Тёмный Charcoal</button>
+      <button class="theme-btn" id="themeToggle" type="button">Warm Charcoal</button>
     </div>
   </header>
 
   <main class="container">
     <div class="eyebrow">100% Local-First Privacy Policy</div>
-    <h1>Политика конфиденциальности</h1>
-    <p class="meta">Актуальная редакция: декабрь 2026 · Соответствует GDPR, CCPA, Apple App Store и Google Play</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective: December 2026 · GDPR, CCPA, and Google Play compliant</p>
 
     <article class="doc-card">
       <div class="summary-box">
-        <strong>Коротко:</strong> atelier · SCORE не собирает, не хранит и не передаёт на серверы разработчика никаких персональных данных, телеметрии, аналитики или истории матчей. Всё работает локально на вашем устройстве.
+        <strong>Summary:</strong> atelier · SCORE collects, stores, and transmits zero personal data, zero telemetry, zero analytics, and zero match history to developer servers. Everything runs locally on your device.
       </div>
 
-      <h2>1. Архитектура без облака (Zero Cloud Tracking)</h2>
+      <h2>1. Zero Cloud Tracking</h2>
       <p>
-        Приложение спроектировано по принципу <strong>100% Local-First</strong>. Мы не используем сторонние рекламные сети, аналитические SDK,
-        файлы cookie для отслеживания, пиксели, внешние CDN-шрифты или облачные базы данных.
+        This application is engineered as <strong>100% Local-First</strong>. We do not include third-party advertising networks,
+        analytics SDKs, tracking cookies, pixels, external CDN fonts, or cloud databases.
       </p>
 
-      <h2>2. Какие данные хранятся локально</h2>
-      <p>Для удобства использования в локальном хранилище устройства (<code>localStorage</code> / хранилище ТВ-приложения) могут сохраняться только технические настройки:</p>
+      <h2>2. Data Stored Locally</h2>
+      <p>Only non-sensitive technical preferences are saved inside your device's local storage (<code>localStorage</code> / TV app storage):</p>
       <ul>
-        <li>Выбранная тема оформления (<strong>Light Alabaster</strong> или <strong>Warm Charcoal</strong>).</li>
-        <li>Пользовательские названия команд, цвета и активный пресет матча.</li>
-        <li>Настройки звука WebAudio и защиты от выгорания экрана OLED.</li>
-        <li>Опциональный <strong>4-значный локальный PIN-код</strong> для защиты пульта судьи.</li>
+        <li>Selected visual theme (<strong>Light Alabaster</strong> or <strong>Warm Charcoal</strong>).</li>
+        <li>Custom team names, team colors, and the active match preset.</li>
+        <li>WebAudio volume settings and OLED burn-in protection preferences.</li>
+        <li>An optional <strong>4-digit local Match PIN</strong> for protecting the referee remote.</li>
       </ul>
-      <p>Вы можете удалить все эти данные в любой момент через сброс настроек приложения или очистку кэша браузера.</p>
+      <p>You can erase all locally stored data at any time by resetting app settings or clearing browser storage.</p>
 
-      <h2>3. Пульт судьи по локальному Wi-Fi</h2>
+      <h2>3. Local Wi-Fi Referee Remote</h2>
       <p>
-        Когда вы запускаете пульт судьи (<strong>./remote.html</strong>) через локальный сервер (<code>node server.js</code>),
-        обмен командами (счёт, таймер, раунды, звуки) происходит исключительно внутри вашей локальной сети Wi-Fi.
-        Команды не покидают пределы маршрутизатора и не записываются на внешние серверы.
+        When using the referee remote (<strong>./remote.html</strong>) with the local server (<code>node server.js</code>),
+        all command traffic (scores, timers, rounds, audio cues) remains strictly within your local Wi-Fi network.
+        Nothing leaves your router or touches external servers.
       </p>
 
-      <h2>4. Покупки и подписки</h2>
+      <h2>4. Purchases &amp; Subscriptions</h2>
       <p>
-        При оформлении <strong>Club Pro</strong> или <strong>Venue Lifetime</strong> через Apple App Store или Google Play обработка платежа,
-        банковских карт и налогов осуществляется исключительно соответствующей платформой (Apple / Google).
-        atelier · SCORE не получает доступ к вашим платёжным реквизитам.
+        When purchasing <strong>Club Pro</strong> or <strong>Commercial Venue</strong> through Google Play or another official Smart TV store,
+        payment processing, card data, and taxes are handled solely by that platform.
+        atelier · SCORE never accesses or stores your payment credentials.
       </p>
 
-      <h2>5. Права пользователей (GDPR / CCPA)</h2>
+      <h2>5. User Rights (GDPR / CCPA)</h2>
       <p>
-        Поскольку мы не собираем и не храним персональные данные на своих серверах, мы не продаём и не передаём информацию третьим лицам.
-        По вопросам конфиденциальности вы можете обратиться к правообладателю через канал поддержки на странице магазина приложений.
+        Because we collect no personal data on our servers, we never sell or share user information with third parties.
+        For privacy inquiries, contact the developer through the support link on the app store listing.
       </p>
     </article>
   </main>
@@ -218,11 +218,11 @@
     <div class="container foot-row">
       <span>© atelier · SCORE — Local-First Smart TV Scoreboard</span>
       <div class="foot-links">
-        <a href="./index.html">Табло</a>
-        <a href="./remote.html">Пульт</a>
-        <a href="./about.html">О продукте</a>
-        <a href="./install.html">Установка</a>
-        <a href="./terms.html">Условия</a>
+        <a href="./index.html">Scoreboard</a>
+        <a href="./remote.html">Remote</a>
+        <a href="./about.html">About</a>
+        <a href="./install.html">Install</a>
+        <a href="./terms.html">Terms</a>
       </div>
     </div>
   </footer>
@@ -236,7 +236,7 @@
       function apply(theme) {
         var next = theme === "charcoal" ? "charcoal" : "alabaster";
         root.setAttribute("data-theme", next);
-        btn.textContent = next === "charcoal" ? "Светлый Alabaster" : "Тёмный Charcoal";
+        btn.textContent = next === "charcoal" ? "Light Alabaster" : "Warm Charcoal";
         try { localStorage.setItem("atelier_theme", next); } catch (e) {}
       }
       apply(saved || "alabaster");

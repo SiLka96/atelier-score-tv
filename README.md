@@ -41,7 +41,7 @@ TABLO/
 │   ├── tv-app.js                 # TV renderer & state sync
 │   └── remote-app.js             # Mobile remote controller
 ├── assets/icons/                 # 13 platform PNG icons & store graphics
-├── platforms/                    # android-tv, tvos, tizen, webos, roku native projects
+├── platforms/                    # android-tv, tizen, webos, roku native projects
 ├── dist/                         # Built packages (web/, .wgt, .ipk, .zip)
 ├── scripts/build-all.js          # Multi-platform bundler & packager
 ├── marketing/aso/                # Store listings (ru, en, es, de, fr, pt-BR)
@@ -74,7 +74,6 @@ Team accents: `terracotta`, `slate`, `sage`, `sand`, `lavender`, `matcha`.
 | **LG webOS** | `dist/atelier-score-webos.ipk` | GNU `ar` (`!<arch>\n`) archive, Back key `461` |
 | **Roku** | `dist/atelier-score-roku.zip` | ZIP (`PK`) archive |
 | **Android TV** | `platforms/android-tv/` | `compileSdk = 35`, `billing-ktx:7.1.1`, `LocalRemoteServer.kt`, `AtelierClockDreamService.kt` |
-| **Apple tvOS** | `platforms/tvos/` | Native `StoreKit` integration |
 
 ## Security & Verification
 

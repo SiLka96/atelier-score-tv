@@ -21,7 +21,7 @@ All store character limits have been programmatically validated with Node.js.
 
 | Locale | Title (`<=30`) | Subtitle (`<=30`) | Short Description (`<=80`) | Keywords (`<=100`) | Promo Text (`<=170`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`ru`** | `Atelier Score — ТВ Табло` (24/30) | `Тихая роскошь для арены` (23/30) | `Дизайнерское ТВ-табло: падел, баскетбол 24/14с, покер, бокс и QR-пульт по Wi-Fi.` (80/80) | `табло,падел,теннис,баскетбол,24с,бокс,хиит,покер,бильярд,таймер,счёт,qr пульт,гонг,клуб` (87/100) | `166/170` |
+| **`ru`** *(localized sample)* | `Atelier Score — ТВ Табло` (24/30) | `Тихая роскошь для арены` (23/30) | `Дизайнерское ТВ-табло: падел, баскетбол 24/14с, покер, бокс и QR-пульт по Wi-Fi.` (80/80) | `табло,падел,теннис,баскетбол,24с,бокс,хиит,покер,бильярд,таймер,счёт,qr пульт,гонг,клуб` (87/100) | `166/170` |
 | **`en`** | `Atelier Score — TV Scoreboard` (29/30) | `Quiet luxury for every court` (28/30) | `Refined TV scoreboard: padel, 24/14s hoops, poker, boxing & Wi-Fi QR remote.` (76/80) | `scoreboard,padel,tennis,basketball,shotclock,poker,boxing,hiit,timer,billiards,qr,remote,club,gong` (98/100) | `167/170` |
 | **`es`** | `Atelier Score — Marcador TV` (27/30) | `Lujo discreto para cada pista` (29/30) | `Marcador TV de diseño: pádel, baloncesto 24/14s, póker, boxeo y mando QR.` (73/80) | `marcador,padel,tenis,baloncesto,24s,poker,boxeo,hiit,billar,reloj,qr,mando,gong,club,torneo` (91/100) | `165/170` |
 | **`de`** | `Atelier Score — Anzeigetafel` (28/30) | `Ruhige Eleganz für jedes Spiel` (30/30) | `Edle TV-Anzeigetafel: Padel, Basketball 24/14s, Poker, Boxen & QR-Steuerung.` (76/80) | `anzeigetafel,padel,tennis,basketball,24s,poker,boxen,hiit,billard,timer,qr,gong,club,uhr` (88/100) | `157/170` |
@@ -52,7 +52,6 @@ All store character limits have been programmatically validated with Node.js.
 
 | Platform Key | Storefront | Key Conversion Focus |
 | :--- | :--- | :--- |
-| `apple_tvos` | Apple App Store (tvOS) | Quiet-luxury Apple tvOS × Dieter Rams craft, Siri Remote focus nav, 4K OLED dark contrast |
 | `google_play_tv` | Google Play (Android TV / Google TV) | Leanback D-pad UX, 80-char short description, instant local Wi-Fi QR phone remote |
 | `amazon_fire_tv` | Amazon Appstore (Fire TV) | Zero-account setup, Fire TV remote speed, 100% offline WebAudio gong/siren reliability |
 | `samsung_tizen` | Samsung Smart Hub (Tizen) | High contrast for sunlit glass padel courts and lounges, crisp large-format typography |
@@ -61,7 +60,7 @@ All store character limits have been programmatically validated with Node.js.
 
 ## 6. Core Differentiators Emphasized Across All Locales
 
-1. **Aesthetic:** Quiet luxury — Apple tvOS × Dieter Rams industrial clarity (zero arcade clutter, zero ads).
+1. **Aesthetic:** Quiet luxury — Swiss chronometry × Dieter Rams industrial clarity (zero arcade clutter, zero ads).
 2. **15-Meter Legibility:** Balanced proportions, high-contrast typography, instant phase color cues.
 3. **Sport Depth:** Padel/Tennis (Golden Point & Advantage), Basketball (24/14s shot clock), Poker Director PRO, Boxing/HIIT, Billiards.
 4. **Offline Acoustics:** Built-in synthesized WebAudio gong, buzzer & siren (zero audio downloads, zero latency).
